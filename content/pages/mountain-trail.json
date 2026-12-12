@@ -1,0 +1,111 @@
+{
+  "label": "Mountain Trail",
+  "fr": {
+    "hero": {
+      "title": "Mountain Trail",
+      "image": {
+        "src": "/images/bandeau-mountain-trail.jpg",
+        "alt": "Une femme sur son chemal pratique le Mountain Trail"
+      }
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Le Mountain Trail a été créé aux Etats Unis en 2001et importé en France en 2017.\n\nCette discipline a pour éthique la **complicité et le calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur (ponts, passages d’eau, parcours de pierres…)**.\n\nL’objectif initial de ce sport est la préparation du couple à l’équitation d’extérieur. Cependant, toutes les équitations peuvent bénéficier de cette préparation mentale et physique passant par des fondamentaux au sol obligatoirement.\n\nPlus qu’une simple discipline, une séance de Mountain Trail est un véritable état des lieux de la relation avec son cheval.\n\nLa pratique se fait au sol, monté, accompagné, en cordelette, en dextre, à cru, sans mors, … En concours, sont distinguées les classes mini horse, jeunes chevaux, longues-rênes ou encore Horse & Dog… Pas de niveau demandé pour les cavaliers, tous les équidés avec ou sans papier peuvent participer.\n\nNous adhérons à la [MTHA France](https://www.mtha.fr/) qui propose un Mountain Trail respectant une approche Horsemanship."
+      },
+      {
+        "type": "split",
+        "body": "Nous proposons actuellement des séances de (re)découverte d’une ½ ou d’1 journée en petit groupe, de pratique libre pour les initiés ou encore des stages avec la présence d’un juge MTHA.\nÉgalement accessibles aux poneys et aux jeunes chevaux, les séances sont adaptées aux capacités de chaque couple cavalier/cheval.\n\nPossibilité d’organiser une séance sur demande à partir de 4 couples au tarif de 50€ la ½ journée et 90 € la journée par couple.\n\nPlus d’infos auprès de Myriam au 06.11.10.80.09",
+        "image": {
+          "src": "/images/photo-mountain-trail-002.jpg",
+          "alt": "Photo discipline Mountain Trail"
+        },
+        "imageSide": "left",
+        "buttonLabel": "Contactez-nous",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "gallery",
+        "tone": "olive",
+        "heading": "Galerie photos",
+        "photos": [
+          {
+            "src": "/images/photo-mountain-trail-003.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-004.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-016.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-009.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-015.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-014.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-013.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-012.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-017.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          },
+          {
+            "src": "/images/photo-mountain-trail-010.jpg",
+            "alt": "Photo discipline Mountain Trail"
+          }
+        ]
+      }
+    ],
+    "bandImage": {
+      "src": "/images/bandeau-bas-mountain-trail.jpg",
+      "alt": "Mountain Trail : Une femme sur son cheval traverse une rivière"
+    },
+    "seo": {
+      "title": "Mountain Trail - Horse Naturally",
+      "description": "Mountain Trail Le Mountain Trail a été créé aux Etats Unis en 2001et importé en France en 2017. Cette discipline a pour éthique la complicité et le calme dans les déplacements du couple cavalier/cheval sur des obstacles naturels et construits rencontrés en extérieur (ponts, passages d’eau, parcours de pierres…). L’objectif…"
+    }
+  },
+  "de": {
+    "hero": {
+      "title": "Mountain Trail"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Der Mountain Trail wurde 2001 in den USA gegründet und 2017 nach Frankreich importiert.\n\nDiese Disziplin hat die Ethik **der Komplizenschaft und Ruhe bei den Bewegungen des Reiter-Pferd-Paares über natürliche und konstruierte Hindernisse im Freien (Brücken, Wasserübergänge, Steinparcours usw.).**\n\nDas ursprüngliche Ziel dieser Sportart besteht darin, das Paar auf das Reiten im Freien vorzubereiten. Allerdings kann jeder Reiter von dieser geistigen und körperlichen Vorbereitung profitieren, die unbedingt Grundlagenkenntnisse am Boden erfordert.\n\nEine Mountain Trail-Sitzung ist mehr als eine einfache Disziplin, sie ist eine echte Bestandsaufnahme der Beziehung zu Ihrem Pferd.\n\nDas Üben erfolgt am Boden, zu Pferd, in Begleitung, am Seil, auf dem Dexter, ohne Sattel, ohne Gebiss usw. Im Wettbewerb werden die Klassen Minipferd, Jungpferd, Langzügel oder auch Pferd & Hund unterschieden. .. Für Reiter ist kein Niveau erforderlich, alle Pferde mit oder ohne Papiere können teilnehmen.\n\nWir sind Mitglied der [MTHA France](https://www.mtha.fr/), die einen Mountain Trail anbietet, bei dem der Horsemanship-Ansatz berücksichtigt wird."
+      },
+      {
+        "type": "split",
+        "body": "Derzeit bieten wir ½- oder 1-tägige (Wieder-)Entdeckungssitzungen in kleinen Gruppen, freies Training für Eingeleitete oder sogar Kurse mit Anwesenheit eines MTHA-Richter.\nDie Kurse sind auch für Ponys und Jungpferde zugänglich und werden an die Fähigkeiten jedes Reiter-Pferd-Paares angepasst.\n\nAuf Anfrage besteht die Möglichkeit, eine Sitzung für 4 oder mehr Paare zum Preis von 50 € pro ½ Tag und 90 € pro Tag und Paar zu organisieren.\n\nWeitere Informationen von Myriam +33 6.11.10.80.09",
+        "imageSide": "left",
+        "buttonLabel": "Kontaktiere-uns",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "gallery",
+        "tone": "olive",
+        "heading": "Fotogalerie"
+      }
+    ],
+    "seo": {
+      "title": "Mountain Trail - Horse Naturally",
+      "description": "Mountain Trail Der Mountain Trail wurde 2001 in den USA gegründet und 2017 nach Frankreich importiert. Diese Disziplin hat die Ethik der Komplizenschaft und Ruhe bei den Bewegungen des Reiter-Pferd-Paares über natürliche und konstruierte Hindernisse im Freien (Brücken, Wasserübergänge, Steinparcours usw.). Das ursprüngliche Ziel dieser Sportart besteht darin, das Paar…"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "label": "Mentions légales",
+  "fr": {
+    "layout": "legal",
+    "hero": {
+      "title": "Mentions légales"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Édition du site Internet",
+        "body": "Le site **Horse Naturally,** marque de la **SCEA Ferme de l’ancienne scierie** (ci-après « **le Site** »), accessible à l’adresse [horsenaturally.com](/) est édité par **Myriam Hertzog Wittig** (ci-après « **l’Editeur** »), dont le domicile est situé :\n\n41 route de Raedersdorf\n68480 Oltingue\n\nForme juridique : Société civile d’exploitation agricole\nN° de SIRET : 82018751600019"
+      },
+      {
+        "type": "text",
+        "heading": "Rédaction du site Internet",
+        "body": "Directeur de la publication : **Myriam Hertzog Wittig**\nContact : +33 (0)6 11 10 80 09 ; [contact@horsenaturally.com](mailto:contact@horsenaturally.com)"
+      },
+      {
+        "type": "text",
+        "heading": "Hébergeur du site Internet",
+        "body": "Le site [horsenaturally.com](/) est hébergé par **GitHub, Inc.** (GitHub Pages) :\n\n- Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis\n- Téléphone : +1 877 448 4820\n- Site web : [github.com](https://github.com)"
+      },
+      {
+        "type": "text",
+        "heading": "Respect de la propriété intellectuelle",
+        "body": "Toutes les marques, photographies, textes, commentaires, illustrations, images animées ou non, séquences vidéo, sons, ainsi que toutes les applications informatiques qui pourraient être utilisées pour faire fonctionner **le Site** et plus généralement tous les éléments reproduits ou utilisés sur **le Site** sont protégés par les lois en vigueur au titre de la propriété intellectuelle.\n\nIls sont la propriété pleine et entière de **l’Editeur** ou de ses partenaires, sauf mentions particulières.\n\nToute reproduction, représentation, utilisation ou adaptation, sous quelque forme que ce soit, de tout ou partie de ces éléments, y compris les applications informatiques, sans l’accord préalable et écrit de **l’Editeur**, sont strictement interdites. Le fait pour **l’Editeur** de ne pas engager de procédure dès la prise de connaissance de ces utilisations non autorisées ne vaut pas acceptation desdites utilisations et renonciation aux poursuites.\n\nSeule l’utilisation pour un usage privé dans un cercle de famille est autorisée et toute autre utilisation est constitutive de contrefaçon et/ou d’atteinte aux droits voisins, sanctionnées par Code de la propriété intellectuelle.\n\nLa reprise de tout ou partie de ce contenu nécessite l’autorisation préalable de l’Editeur ou du titulaire des droits sur ce contenu."
+      },
+      {
+        "type": "text",
+        "heading": "Liens hypertextes",
+        "body": "Le Site peut contenir des liens hypertexte donnant accès à d’autres sites web édités et gérés par des tiers et non par **l’Editeur**.\n\n**L’Editeur** ne pourra être tenu responsable directement ou indirectement dans le cas où lesdits sites tiers ne respecteraient pas les dispositions légales."
+      }
+    ],
+    "seo": {
+      "title": "Mentions légales - Horse Naturally",
+      "description": "Mentions légales Édition du site Internet Le site Horse Naturally, marque de la SCEA Ferme de l’ancienne scierie (ci-après « le Site »), accessible à l’adresse horsenaturally.com est édité par Myriam Hertzog Wittig (ci-après « l’Editeur »), dont le domicile est situé : 41 route de Raedersdorf68480 Oltingue Forme juridique…"
+    }
+  },
+  "de": {
+    "layout": "legal",
+    "hero": {
+      "title": "Impressum"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Édition du site Internet",
+        "body": "Le site **Horse Naturally,** marque de la **SCEA Ferme de l’ancienne scierie** (ci-après « **le Site** »), accessible à l’adresse [horsenaturally.com](/) est édité par **Myriam Hertzog Wittig** (ci-après « **l’Editeur** »), dont le domicile est situé :\n\n41 route de Raedersdorf\n68480 Oltingue\n\nForme juridique : Société civile d’exploitation agricole\nN° de SIRET : 82018751600019"
+      },
+      {
+        "type": "text",
+        "heading": "Rédaction du site Internet",
+        "body": "Directeur de la publication : **Myriam Hertzog Wittig**\nContact : +33 (0)6 11 10 80 09 ; [contact@horsenaturally.com](mailto:contact@horsenaturally.com)"
+      },
+      {
+        "type": "text",
+        "heading": "Hébergeur du site Internet",
+        "body": "Le site [horsenaturally.com](/) est hébergé par **GitHub, Inc.** (GitHub Pages) :\n\n- Adresse : 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis\n- Téléphone : +1 877 448 4820\n- Site web : [github.com](https://github.com)"
+      },
+      {
+        "type": "text",
+        "heading": "Respect de la propriété intellectuelle",
+        "body": "Toutes les marques, photographies, textes, commentaires, illustrations, images animées ou non, séquences vidéo, sons, ainsi que toutes les applications informatiques qui pourraient être utilisées pour faire fonctionner **le Site** et plus généralement tous les éléments reproduits ou utilisés sur **le Site** sont protégés par les lois en vigueur au titre de la propriété intellectuelle.\n\nIls sont la propriété pleine et entière de **l’Editeur** ou de ses partenaires, sauf mentions particulières.\n\nToute reproduction, représentation, utilisation ou adaptation, sous quelque forme que ce soit, de tout ou partie de ces éléments, y compris les applications informatiques, sans l’accord préalable et écrit de **l’Editeur**, sont strictement interdites. Le fait pour **l’Editeur** de ne pas engager de procédure dès la prise de connaissance de ces utilisations non autorisées ne vaut pas acceptation desdites utilisations et renonciation aux poursuites.\n\nSeule l’utilisation pour un usage privé dans un cercle de famille est autorisée et toute autre utilisation est constitutive de contrefaçon et/ou d’atteinte aux droits voisins, sanctionnées par Code de la propriété intellectuelle.\n\nLa reprise de tout ou partie de ce contenu nécessite l’autorisation préalable de l’Editeur ou du titulaire des droits sur ce contenu."
+      },
+      {
+        "type": "text",
+        "heading": "Liens hypertextes",
+        "body": "Le Site peut contenir des liens hypertexte donnant accès à d’autres sites web édités et gérés par des tiers et non par **l’Editeur**.\n\n**L’Editeur** ne pourra être tenu responsable directement ou indirectement dans le cas où lesdits sites tiers ne respecteraient pas les dispositions légales."
+      }
+    ],
+    "seo": {
+      "title": "Impressum - Horse Naturally",
+      "description": "Impressum Édition du site Internet Le site Horse Naturally, marque de la SCEA Ferme de l’ancienne scierie (ci-après « le Site »), accessible à l’adresse horsenaturally.com est édité par Myriam Hertzog Wittig (ci-après « l’Editeur »), dont le domicile est situé : 41 route de Raedersdorf68480 Oltingue Forme juridique :…"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "label": "À propos",
+  "fr": {
+    "hero": {
+      "title": "À propos de Horse naturally",
+      "align": "center",
+      "tone": "pale"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "tone": "pale",
+        "align": "center",
+        "image": {
+          "src": "/images/grand-logo-horse-naturally.jpg",
+          "alt": "Logo Horse Naturally"
+        },
+        "body": "Pour le bien-être du cheval et de l’Homme\n\n**### Myriam et Xavier sont deux passionnés qui réalisent leur rêve autour du cheval.\nEn équipe depuis 2014, ils offrent des prestations et services de qualité sur mesure.**\n"
+      },
+      {
+        "type": "tiles",
+        "tone": "pale",
+        "variant": "team",
+        "items": [
+          {
+            "image": {
+              "src": "/images/photo-kevin.jpg",
+              "alt": "Photo de Kevin"
+            },
+            "text": "**Xavier** est avant tout un travailleur acharné et un esprit libre qui aime passer du temps avec les autres et s’éclater dans toutes sortes de travaux jusqu’aux plus imposants.\n\nToujours souriant, l’aide familial de la ferme paternelle est devenu scieur de charpentes puis « le caïd du mouton » avant de développer [la pension pour chevaux](/pension-chevaux). Mais c’est surtout un créateur d’adaptations sur-mesure et un bâtisseur hors pair pour rendre sa ferme plus fonctionnelle."
+          },
+          {
+            "image": {
+              "src": "/images/myriam-cheval.jpg",
+              "alt": "Myriam Hertzog"
+            },
+            "text": "**Myriam** est une passionnée du vivant. Ses passions se déclinent aussi bien sur le plan interpersonnel qu’inter-espèces. D’où son intérêt pour la pension Paddock Paradise avec des soins naturels et biologiques pour les chevaux, [la Communication Non Violente](https://fr.wikipedia.org/wiki/Communication_non_violente) de Marshall B. Rosenberg, la permaculture et le Mountain Trail.\n\nSon parcours professionnel évolutif, la découverte du coaching et l’achat de son propre cheval l’ont naturellement amenée à ses activités actuelles."
+          },
+          {
+            "image": {
+              "src": "/images/julie-cheval.jpg",
+              "alt": "Horse Naturally : Julie"
+            },
+            "text": "**Julie** est impliquée dans les soins aux chevaux, l’entretien des différents parcs et le travail des équidés.\n\nAprès avoir été formée en présentiel pendant un an chez *Allegria,* *relation de complicité*, elle s’est tout naturellement tournée vers une approche tout en douceur du cheval, non sans fermeté.\n\nElle est par ailleurs l’heureuse propriétaire d’un PS réformé des courses auquel elle souhaite une nouvelle et belle vie."
+          },
+          {
+            "image": {
+              "src": "/images/loane-cheval.jpg",
+              "alt": "Horse Naturally : Loane"
+            },
+            "text": "**Loane** est passionnée par les équidés depuis l’âge de 4 ans.\n\nElle effectue actuellement un apprentissage de Palefrenier-Soigneur avec pour but d’ouvrir sa propre structure dans le cheval de sport.\n\nSa discipline préférée : le saut d’obstacles"
+          },
+          {
+            "image": {
+              "src": "/images/simba-cheval.jpg",
+              "alt": "Horse Naturally : Simba"
+            },
+            "text": "**Simba**, roi de la ferme.\nArrivé à la ferme en janvier 2022, Simba est encore au travail auprès de Xavier. Il a une forte tête et aussi de belles aptitudes naturelles pour mener les troupeaux de moutons.\n\nMême les chevaux ne lui font pas peur. 20 kg de plaisir et de travail avec une énergie débordante."
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "À propos  - Horse naturally",
+      "description": "À propos - Horse naturally c'est une équipe de passionnées qui réalisent leur rêve autour du cheval. En équipe depuis 2014, ils offrent des prestations et services sur mesure."
+    }
+  },
+  "de": {
+    "hero": {
+      "title": "In bezug auf Horse naturally",
+      "align": "center",
+      "tone": "pale"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "tone": "pale",
+        "align": "center",
+        "body": "Zum Wohl von Pferd und Mensch\n\n**### Myriam und Xavier sind zwei Enthusiasten, die ihren Traum rund um das Pferd verwirklichen.\nAls Team bieten sie seit 2014 qualität&maßgeschneiderte Dienstleistungen an.**\n"
+      },
+      {
+        "type": "tiles",
+        "tone": "pale",
+        "variant": "team",
+        "items": [
+          {
+            "text": "**Xavier** ist vor allem ein harter Arbeiter und ein Freigeist, der es genießt, Zeit mit anderen zu verbringen und Spaß an allen Arten von Jobs bis hin zu den größten zu haben.\n\nImmer lächelnd wurde der Familienhelfer des väterlichen Hofes Säger und dann „König der Schafe“, bevor er die Pension für Pferde entwickelte.\n\nVor allem aber ist er ein Schöpfer maßgeschneiderter Anpassungen und ein hervorragender Baumeister, um seinen Hof funktionaler zu machen."
+          },
+          {
+            "text": "**Myriam** hat eine Leidenschaft für das Lebendige. Diese kommt sowohl auf zwischenmenschlicher als auch auf interspezieller Ebene zum Ausdruck. Daher ihr Interesse an Paddock Paradise mit natürliche und biologische Pfelge der Pferde, Marshall B. Rosenbergs [gewaltfreier Kommunikation](https://de.wikipedia.org/wiki/Gewaltfreie_Kommunikation) und Permakultur.\n\nIhre sich entwickelnde berufliche Laufbahn, die Entdeckung des Coachings und der Kauf ihren eigenen Pferdes führten sie natürlich zu ihren heutigen Aktivitäten."
+          },
+          {
+            "text": "**Julie** ist in die Pferde, Stallpflege & Pferdearbeit involviert.\n\nNachdem sie ein Jahr lang bei *Allegria, relation de complicité* trainiert wurde, wandte sie sich ganz natürlich einem sanften Umgang mit dem Pferd zu, nicht ohne Entschlossenheit.\n\nSie ist außerdem glückliche Besitzerin eines reformierten Vollbut Rennpferd, dem sie ein neues und schönes Leben wünscht."
+          },
+          {
+            "text": "**Loane** hat seit ihrem vierten Lebensjahr eine Leidenschaft für Pferde.\n\nDerzeit absolviert sie eine Ausbildung zur Pferdepflegerin mit dem Ziel, eine eigene Struktur im Bereich Sportpferde zu eröffnen.\n\nIhre Lieblingsdisziplin: Springreiten"
+          },
+          {
+            "text": "**Simba**, König der Farm.\n\nIm Januar 2022 ist Simba auf der Farm angekommen, und immer noch mit Xavier an der Arbeit. Er hat eine starke Persönlichkeit und auch große natürliche Fähigkeiten, Schafe zu führen. Auch Pferde machen ihm keine Angst. 20 kg Freude und Arbeit mit grenzenloser Energie."
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "In bezug auf  - Horse naturally",
+      "description": "In bezug auf - Horse naturally ist ein team von enthusiasten, die ihren traum rund ums pferd verwirklichen. Als Team bieten sie seit 2014 maßgeschneiderte Dienstleistungen und Dienstleistungen an."
+    }
+  }
+}

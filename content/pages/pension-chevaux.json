@@ -1,0 +1,893 @@
+{
+  "label": "Pension chevaux",
+  "fr": {
+    "hero": {
+      "title": "Pension pour chevaux en pleine nature",
+      "intro": "### **Horse Naturally** a pour vocation d’offrir aux **chevaux en pension** une vie respectant leurs**besoins fondamentaux**de mouvement, de **vie sociale et d’intégrité** au sein d’un troupeau stable. Nous accueillons principalement des chevaux de loisirs mais aussi des chevaux à la retraite ainsi que des jeunes chevaux, notamment des pouliches.",
+      "image": {
+        "src": "/images/cheval-traverse-riviere.jpg",
+        "alt": "Un cheval noir traverse une rivière"
+      }
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Dans la pension, les chevaux vivent en groupe à l’extérieur toute l’année. Ils ont accès à une alimentation naturelle à base de fibres variées. Ils arpentent les pistes stabilisées et ont un accès limité à l’herbe responsable de maladies. Les litières confortables, issues de nos céréales à paille, sont fort appréciées des chevaux.\n\nNous sommes particulièrement vigilants à la constance de notre offre de services et favorisons une bonne **ambiance, familiale et détendue**."
+      },
+      {
+        "type": "checklist",
+        "tone": "pale",
+        "heading": "Nos particularités",
+        "points": [
+          "Hébergement en pension Paddock Paradise inspiré du [modèle de Jaime Jackson](https://paddockparadise.net/)",
+          "Du mouvement les pieds au sec toute l’année, de l’espace et de la tranquillité",
+          "Des chevaux zen, en groupe 24h/24 et 7j/7",
+          "De la variété et de la stimulation par l’environnement naturel et sauvage",
+          "Des conditions optimales pour éviter fourbure et colique, limiter l’arthrose",
+          "Un superbe environnement de balade varié à la porte de la pension",
+          "Le choix des intervenants : vétérinaire, pareur, enseignant…",
+          "Chevaux pieds nus privilégiés",
+          "Vaccination libre",
+          "Coprologie trimestrielle",
+          "Choix du traitement anti parasitaires",
+          "A votre écoute, ambiance conviviale et festive",
+          "Équipe professionnelle consciencieuse disposant de bonnes connaissances des chevaux",
+          "Travail très soigné",
+          "Bacs à eau propres",
+          "Accès à la rivière",
+          "Prés très soignés (plantes toxiques, refus)",
+          "Grands espaces de couchage et de mouvement",
+          "Contacts journaliers avec chaque cheval",
+          "Masques mis et enlevés quotidiennement",
+          "Le cas échéant, désinfection des plaies et blessures signalées aux propriétaires",
+          "Soins et services particuliers facturables",
+          "Éducation du jeune cheval",
+          "Clôtures électriques 3 niveaux en très bon état et sur secteur",
+          "Van pour exercer l’embarquement",
+          "Logement sur place, surveillance étendue des accès"
+        ],
+        "resultsHeading": "Résultats ?",
+        "results": [
+          "Des chevaux calmes et éveillés qui révèlent leur vraie nature",
+          "Des propriétaires heureux"
+        ]
+      },
+      {
+        "type": "split",
+        "heading": "4 formules pour répondre à vos attentes",
+        "body": "- La pension **[Paddock Paradise](#paddock-paradise)** pour 2 groupes de hongres\n- Pension **[Paddock-Boxes + paddock-trail collectif](#paddock-boxes)** pour 1 groupe de juments\n- La pension **[Paddock Paradise Rutle](#paddock-rutle)** pour un groupe mixte de pouliches et de juments à la retraite\n- Pension privative **[Paddock de la Carrière](#paddock-carriere)**, actuellement complète",
+        "image": {
+          "src": "/images/chevaux-foret.jpg",
+          "alt": "Paddock Paradise : Accès à la variété des fibres"
+        },
+        "imageSide": "left",
+        "imageSize": "small"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-paradise",
+        "tone": "green",
+        "imageSide": "left",
+        "heading": "Pension chevaux Paddock Paradise",
+        "facts": "- **6 places dans le premier groupe**\n- **6 à 8 places dans le second groupe**\n- **A l’extérieur 24h/24 toute l’année**\n\n495 € TTC/mois/cheval\nCaution : 1 mois",
+        "body": "La pension Paddock Paradise offre aux chevaux une **vie au plus près de leurs besoins fondamentaux**. Ils vivent toute l’année pieds nus, à l’extérieur 24h/24. Ils circulent sur plus d’1 km de piste stabilisée (empierrée, ensablée et en terre) qui s’élargit par endroits sur de grandes aires.\n\nCe parcours bordé d’arbres offre : abris, sel, eau et différents filets à foin. Plusieurs variétés de grands arbres et de haies bordent les cours d’eau qui longent les pistes. Autant d’occasions pour les chevaux de varier les plaisirs et de **se soigner grâce aux plantes, bourgeons, feuilles, fruits, écorces**.\n\nLeurs balades nourrissantes sont entrecoupées de temps de repos, de jeux, de toilettage mutuel et de déconnades ! L’accès à **l’herbe** sur les parcelles est **limité**.",
+        "image": {
+          "src": "/images/cheval-noir-enclos.jpg"
+        },
+        "buttonLabel": "Visite",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-boxes",
+        "tone": "pale",
+        "imageSide": "right",
+        "heading": "Pension chevaux Paddock-Boxes",
+        "subheading": "avec paddock-trail collectif",
+        "facts": "- **4 à 6 places**\n- **A l’extérieur le jour / à l’intérieur la nuit**\n- **Espace individuel / Idéal repos**\n\n495 € TTC/mois/cheval\nCaution : 1 mois",
+        "body": "Les chevaux vivent en petit groupe le jour sur **un grand paddock collectif et une piste (trail) circulaire** stabilisée et ensablée.\n\nIls bénéficient ainsi de l’**ombre des grands arbres et de la fraîcheur** de la rivière avec plusieurs points de foin et d’eau. Un accès limité à l’herbe leur permet également de brouter près des chevaux du Paddock Paradise.\n\nIls peuvent **varier leur alimentation** grâce aux différentes essences d’arbres sur leur trajet bordant les cours d’eau. La nuit ils bénéficient d’un paddock-box individuel à l’écurie.",
+        "image": {
+          "src": "/images/chevaux-piste.jpg"
+        },
+        "buttonLabel": "Visite",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-rutle",
+        "tone": "sage",
+        "imageSide": "left",
+        "heading": "Pension chevaux Paddock Paradise Rutle",
+        "facts": "- **10 à 12 places**\n- **Tranquillité assurée**\n- **Groupe de tous les âges, à partir de 12 mois**\n- **Soins et services supplémentaires payants (éducation, compléments alimentaires, soins divers)**\n\n414€/mois/cheval\nCaution : 1 mois",
+        "body": "Cette pension bénéficie d‘**une piste stabilisée, ensablée et circulaire d’environ 650m**.\nElle relie le **grand paddock** avec les abris aux **différents points de foin à l’ombre des grands arbres le long de la rivière en passant par le sel et le bac à eau.**\n\nSur ce parcours, les chevaux accèdent en outre à différents arbres fourragers dont ils recherchent les feuilles plus particulièrement à l’automne. La fraîcheur de la rivière est également appréciée. Accès à l’herbe prolongé en belle saison.\n\nDe plus, ce lieu accueille les activités de l’association partenaire **EquiConnected** et verra la construction d’un **rond de longe** en 2026",
+        "photos": [
+          {
+            "src": "/images/chevaux-chemin-rutle.jpg",
+            "alt": "Des chevaux se promènent sur une piste ensablée"
+          },
+          {
+            "src": "/images/education-jeune-cheval-4.jpg",
+            "alt": "Education jeune cheval"
+          },
+          {
+            "src": "/images/education-jeune-cheval-5.jpg",
+            "alt": "Promenade pouliche"
+          },
+          {
+            "src": "/images/education-jeune-cheval-3.jpg",
+            "alt": "Education pouliche"
+          },
+          {
+            "src": "/images/education-jeune-cheval-8.jpg",
+            "alt": "Entrainement cheval"
+          },
+          {
+            "src": "/images/education-jeune-cheval-7.jpg",
+            "alt": "Entrainement cheval"
+          }
+        ],
+        "buttonLabel": "Visite",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-carriere",
+        "tone": "olive",
+        "imageSide": "right",
+        "heading": "Pension chevaux Paddock de la Carrière (complète)",
+        "facts": "- **2 places**\n- **Espace privatif / Idéal confort**\n- **Accès à 2 grands prés : durée de pâturage à convenir**",
+        "body": "La pension privative Paddock de la Carrière bénéficie d’une **situation centrale** à côté des installations équestres :\n\nCarrière, rond de longe, Mountain Trail, aire de pansage, douche, toilettes, club house et espaces détente.\n\nCette pension dispose d’un abri en bois situé sur un grand paddock stabilisé et ensablé avec un râtelier à foin et un bac à eau.\n\nLes chevaux ont un accès direct et privatif à deux grands prés.",
+        "image": {
+          "src": "/images/poneys.jpg"
+        },
+        "buttonLabel": "Visite",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Paddock-boxes",
+          "Paddock de la Carrière",
+          "Paddock Paradise",
+          "PP Rütle"
+        ],
+        "rows": [
+          {
+            "label": "Pieds nus",
+            "cells": [
+              "Duplos acceptés",
+              "Au choix",
+              "Oui / Duplos acceptés",
+              "Oui"
+            ]
+          },
+          {
+            "label": "Vaccination libre",
+            "cells": [
+              "Oui",
+              "Oui",
+              "Oui",
+              "Oui"
+            ]
+          },
+          {
+            "label": "Coprologie (à charge du propriétaire)",
+            "cells": [
+              "Trimestrielle",
+              "Trimestrielle",
+              "Trimestrielle",
+              "Trimestrielle"
+            ]
+          },
+          {
+            "label": "Régulation parasitaire/vermifuge",
+            "cells": [
+              "Au choix",
+              "Au choix",
+              "Au choix",
+              "Au choix"
+            ]
+          },
+          {
+            "label": "Accès à l'herbe",
+            "cells": [
+              "Restreint",
+              "À définir",
+              "Restreint",
+              "Belle saison"
+            ]
+          },
+          {
+            "label": "Vie en groupe à l'extérieur",
+            "cells": [
+              "Le jour",
+              "Permanente",
+              "Permanente",
+              "Permanente"
+            ]
+          },
+          {
+            "label": "Accès à des fibres variées",
+            "cells": [
+              "Accès libre",
+              "Distribuées",
+              "Accès libre",
+              "Accès libre"
+            ]
+          },
+          {
+            "label": "Accès aux installations sportives",
+            "cells": [
+              "À 80 m",
+              "À 20 m",
+              "À 300 m",
+              "À 700 m"
+            ]
+          },
+          {
+            "label": "Compléments alimentaires distribués quotidiennement",
+            "cells": [
+              "À la charge du propriétaire",
+              "À la charge du propriétaire",
+              "À la charge du propriétaire",
+              "À la charge du propriétaire"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiles",
+        "tone": "pale",
+        "heading": "Equipements et services",
+        "items": [
+          {
+            "image": {
+              "src": "/images/terrain-entrainement-chevaux.jpg",
+              "alt": "Carrière de sable"
+            },
+            "text": "Carrière de sable 20m x 40m, éclairée, arrosée, hersée régulièrement et praticable quasiment toute l’année"
+          },
+          {
+            "image": {
+              "src": "/images/palissade-terrain-entrainement.jpg",
+              "alt": "Des ronds de longe de 15m de diamètre"
+            },
+            "text": "Rond de longe, environ 15m de diamètre, arrosé, ratissé et praticable quasiment toute l’année"
+          },
+          {
+            "image": {
+              "src": "/images/mountain-trail-cheval.jpg",
+              "alt": "Mountain Trail : pour chevaux jusqu'à 800 kg"
+            },
+            "text": "Parcours Mountain Trail de 25 dispositifs"
+          },
+          {
+            "image": {
+              "src": "/images/femme-cheval-noir.jpg",
+              "alt": "Une femme se tient au coté d'un cheval noir dans l'espace de pansage"
+            },
+            "text": "Aire de pansage"
+          },
+          {
+            "image": {
+              "src": "/images/aire-douche-cheval.jpg",
+              "alt": "Une aire de douche pour les chevaux"
+            },
+            "text": "Aire de douche"
+          },
+          {
+            "image": {
+              "src": "/images/armoires-individuelles.jpg",
+              "alt": "Espace sellerie pour les chevaux avec de grandes armoires"
+            },
+            "text": "Espace sellerie avec de grandes armoires individuelles et un support pour pads et couvertures"
+          },
+          {
+            "image": {
+              "src": "/images/toilettes-seches.jpg",
+              "alt": "Vue d'extérieure de toilettes sèches"
+            },
+            "text": "Toilettes sèches"
+          },
+          {
+            "image": {
+              "src": "/images/table-chaise-nature-detente.jpg",
+              "alt": "Espace détente au soleil"
+            },
+            "text": "Espace détente au soleil"
+          },
+          {
+            "image": {
+              "src": "/images/club-house.jpg",
+              "alt": "Club House"
+            },
+            "text": "Club house"
+          },
+          {
+            "image": {
+              "src": "/images/remorque-chevaux.jpg",
+              "alt": "Un parking pour vans et voitures"
+            },
+            "text": "Parking pour vans et voitures, facile d’accès"
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "Foire Aux Questions",
+        "items": [
+          {
+            "question": "Qu'est ce qu'un Paddock Paradise ?",
+            "answer": "Son concepteur, Jaime Jackson, a observé les chevaux sauvages du parc national du Great Basin au Etats Unis pendant plusieurs années. Ce qui l’a amené à créer un **mode d’hébergement naturel suivant le mode de vie naturel**de ces chevaux.\n\nLe Paddock Paradise met les chevaux dans un environnement naturel simulé. Son objectif est de stimuler le mouvement naturel et les comportements de socialisation qui sont essentiels pour un cheval sain.\n\nC’est l’endroit le plus adapté à la guérison ou la prévention du syndrome naviculaire et de la fourbure. Il encourage également les comportements naturels d’alimentation qui sont **cohérents avec le système digestif du cheval**. Et il facilite la mise en œuvre d’un régime sain (anti fourbure). Sans compter que le mouvement naturel et continu prépare les chevaux aux activités équestres. Plus besoin d’échauffement !\n\nLa promesse et l’intention du Paddock Paradise est toujours de livrer un **cheval sain de corps et sain des pieds**."
+          },
+          {
+            "question": "Comment sera intégré mon cheval ?",
+            "answer": "Horse naturally privilégie l’**intégration en douceur**afin de **réduire** au maximum le **stress** des chevaux.\n\nUn nouveau venu sera tout d’abord mis dans un espace contigu à celui du groupe vivant déjà sur place. Après observation des interactions entre le groupe et le nouveau venu, nous ajoutons le plus souvent un premier compagnon au nouveau cheval avant de les mettre tous ensemble.\n\nNous demandons par ailleurs à chaque propriétaire de ne pas éloigner son cheval du groupe pendant les premiers jours après l’arrivée du nouveau venu afin de lui permettre de trouver la **sécurité relationnelle**dont il a besoin auprès de ses congénères en tant qu’animal grégaire."
+          },
+          {
+            "question": "Pourquoi limitez vous l’accès au pré ?",
+            "answer": "Force est de constater que l’herbe verte n’est pas la nourriture idéale pour un cheval. Une **mise au pré**au printemps est progressive car l’herbe implique des **risques accrus de maladies**, notamment de **fourbure** pour ne parler que d’elle.\n\nChaque propriétaire habitue donc son cheval individuellement à l’herbe, Horse naturally prenant le relais à partir d’1 heure/jour pour aller jusqu’à **3 heures**."
+          },
+          {
+            "question": "Les chevaux ont-ils accès au pré été comme hiver ?",
+            "answer": "Ils y ont surtout accès à la **belle saison, d’avril à octobre environ.**\n\nPour le reste de l’année c’est rare, car nous laissons nos prés se reposer et donc se renouveler pour offrir une herbe de **qualité** aux chevaux.\n\nPas de problème pour les chevaux qui sont de toute manière capables de s’amuser par tous les temps sur les pistes et les grands paddocks."
+          },
+          {
+            "question": "Les filets à foin et les bacs à eau sont-ils remplis en permanence ?",
+            "answer": "Afin de simuler la vie à l’état sauvage selon les principes du concepteur du Paddock Paradise Jaime Jackson, nous favorisons le déplacement sur la piste. Nous approvisionnons les râteliers et filets à foin pour que **chaque cheval**ait un accès au foin sans qu’il y ait de blessures inutiles.\n\nNous surveillons ce point avec beaucoup de **vigilance**, en particulier quand ils n’ont pas l’occasion de manger les autres fibres naturelles le long de la piste (feuilles, écorce, bourgeons, fruits…) comme en hiver. Et même si tous les filets ne sont pas remplis en permanence, très exceptionnelles sont les fois où les chevaux doivent patienter un peu pour le réapprovisionnement en foin. Nous ne savons que trop bien à quel point les laisser avec un estomac vide leur est préjudiciable.\n\nLe niveau d’eau du bac est également **suivide près**. Et même s’il arrive que nous laissions se vider un bac, pour le nettoyer ou le déplacer, le réapprovisionnement est souvent déjà en route. De plus, l’accès à la rivière leur permet de venir y boire si besoin."
+          },
+          {
+            "question": "Combien de fois passez vous voir les chevaux dans les parcs ?",
+            "answer": "Nous passons au **minimum 2 fois**par jour dans chaque parc.\n\nEt souvent bien plus, en fonction des besoins : sortie du pré, approvisionnements ou travaux à réaliser.\n\nCes déplacements nous donnent l’occasion d’avoir un œil sur les chevaux et sur la sécurité des installations."
+          },
+          {
+            "question": "Les compléments alimentaires sont-ils inclus ?",
+            "answer": "Le foin est la nourriture de base des chevaux chez Horse naturally. Elle est **enrichie** de toutes les **plantes, haies, fruits et feuillage** des arbres à leur disposition dans leur environnement naturel.\n\nIls bénéficient ainsi d’une nourriture **variée et adaptée à leur système digestif**.\n\nChaque propriétaire complémente son cheval à sa guise en minéraux et oligo-éléments. Et pour le **fun** nous leur donnons accès à quelques heures de pré par jour quand cela est possible, essentiellement pendant la belle saison."
+          },
+          {
+            "question": "Réalisez vous des coprologies ?",
+            "answer": "Nous réalisons des coprologies **tous les trimestres**, en février, mai, août et novembre. Les chevaux vermifugés chimiquement en début d’hiver peuvent en être exemptés.\n\nLa coprologie sert d’indicateur et permet à chaque propriétaire d’opter pour le traitement de son **choix**. L’accès au pré est alors supprimé pendant environ 72 heures après vermifuge.\n\nLe vermifuge ainsi que le maintien sur le trail sont **à** la **charge** de chaque **propriétaire**."
+          },
+          {
+            "question": "Qu’en est-il des vermifuges et des soins en général ?",
+            "answer": "Chaque propriétaire de cheval a le choix de son vétérinaire. Nos propres chevaux bénéficient aussi bien des services d’un vétérinaire équin soignant au naturel que de vétérinaires équins conventionnels favorisant les soins au naturel.\n\nTout comme certains clients, nous utilisons des **alternatives naturelles et biologiques pour réguler le parasitisme** de nos propres chevaux.\n\nPar contre nous sommes conscients que l’approche naturelle ne s’impose pas. C’est une démarche personnelle dont chacun doit être convaincu. Aussi, laissons-nous le choix à chaque propriétaire de traiter son cheval comme il l’entend. Cependant, après un vermifuge chimique le cheval traité, voire le groupe entier, est privé de pré pendant 72 heures pour éviter la destruction de la vie des sols.\n\nPour la bonne entente entre partisans du « naturel » et du « chimique », **il est impératif que chacun soit assez à l’aise avec les deux approches.**Et nous nous tenons à la disposition de chacun pour toute question à ce sujet."
+          },
+          {
+            "question": "Pourquoi utiliser la régulation parasitaire naturelle ?",
+            "answer": "A notre connaissance, la **présence importante de parasites** est liée à un **dysfonctionnement interne** qui sera recherché et traité avec l’approche au naturel contrairement à l’approche conventionnelle qui traite le symptôme sans remonter à la cause.\n\nTraiter son cheval avec des régulateurs parasitaires naturels – et d’une manière générale avec le moins possible de produits chimiques et industriels – lui permettra de **renforcer son système immunitaire**ce qui lui évitera la présence importante de parasites et le développement de maladies.\n\nLa régulation parasitaire n’aura pas les effets dévastateurs des vermifuges chimiques et **préservera** aussi bien la **flore digestive** d’un cheval – et donc son **système immunitaire** – que les sols alors qu’un vermifuge chimique détruira certes une grande partie des parasites (les plus faibles) MAIS AUSSI la flore de votre cheval ainsi que toute vie dans un périmètre d’1m autour de chaque crottin. Sans oublier que les parasites ont la faculté de développer des résistances importantes aux molécules chimiques.\n\nIl est donc primordial de soigner et de nourrir son cheval de manière naturelle et biologique pour lui permettre d’avoir un système immunitaire au top."
+          }
+        ]
+      },
+      {
+        "type": "testimonials",
+        "tone": "pale",
+        "heading": "Témoignages clients",
+        "items": [
+          {
+            "name": "Brigitte avec Stacy, décembre 2024",
+            "detail": "Pension paddock-boxe & paddock Trail",
+            "text": "Un poney frugal qui ne doit pas rester constamment au pâturage, mais qui ne passe pas non plus toute la journée au boxe. Comment est-ce possible ? J'ai trouvé la solution : le \"Paddock Paradise\" de \"Horse Naturally\". Myriam et Xavier s'occupent extrêmement bien des chevaux et les installations sont toujours impeccablement propres. Je n'ai jamais vu d'eau sale ou de boxes mal nettoyés. Ma jument Stacy vit en groupe avec d’autres juments en journée et profite du calme dans les boxes la nuit. Le matin, tout le troupeau sort tranquillement et sans stress sur la piste où il passe la journée à se déplacer et à profiter des structures variées du terrain, des arbres offrant de l'ombre et d'un ruisseau joyeusement gazouillant. Du foin dans des filets est toujours disponible, et pendant environ 7 mois par an, ils ont aussi environ 4 heures de pâturage par jour. Je suis ravie d’avoir trouvé cet endroit. Un grand merci, également pour vos mots toujours gentils, chers Myriam et Xavier !!!",
+            "image": {
+              "src": "/images/stacy-cheval.jpg",
+              "alt": "Brigitte avec Stacy"
+            }
+          },
+          {
+            "name": "K Town Queen avec Jay Jay, Juin 2022",
+            "detail": "Pension paddock paradise",
+            "text": "Une belle écurie, avec de nombreuses possibilités de mouvement. Les propriétaires sont très accommodants et ouverts aux idées. Je suis très satisfaite.",
+            "image": {
+              "src": "/images/portrait-k-town-queen.jpg",
+              "alt": "K Town Queen avec Jay Jay"
+            }
+          },
+          {
+            "name": "Claudia avec Lucky Luke, Juillet 2021",
+            "detail": "Pension paddock paradise",
+            "text": "Nos chevaux vivent depuis trois bons mois dans la pension Paddock Paradise de Horse naturally. Ils se sont vite et bien intégrés. Le petit groupe de hongres s’est bien mélangé. L’atmosphère, calme, reposante et amicale déteint sur les chevaux et leurs propriétaires. On se sent le bienvenu depuis le début. Les chevaux sont très détendus et recherchent curieusement les différentes variétés de plantes à manger le long des pistes. Le temps passé à l’herbe nourrissante est pleinement apprécié. Myriam, Mylène et Xavier s’occupent des chevaux et leur fournissent les soins avec amour. Nous découvrons peu à peu le bel environnement en balade. Nous sommes très heureux d’avoir trouvé ce havre de paix ! Chevaux heureux = propriétaires heureux !",
+            "image": {
+              "src": "/images/claudias-pferd.jpg",
+              "alt": "Claudia avec Lucky Luke, Juillet 2021"
+            }
+          },
+          {
+            "name": "Sibylle avec Caramello, Octobre 2020",
+            "detail": "Pension paddock-boxe + pré",
+            "text": "Une petite mais belle pension pour chevaux, généreuse, très propre avec une écurie claire et des prés bien entretenus. Les chevaux sont traités avec beaucoup de dévouement et d’amour. L’ambiance à l’écurie est faite de calme, d’amitié et de tolérance. J’apprécie autant les infrastructures fonctionnelles et toujours disponibles (carrière éclairée, rond de longe, aire de douche) que l’espace de balade varié aux portes de la pension. Les propriétaires incarnent honnêteté et confiance et des solutions sont recherchées dans chaque situation avec une mine d’idées. Je reviendrais encore et encore. Merci pour tout !",
+            "image": {
+              "src": "/images/sibylle-pferd.jpg",
+              "alt": "Sibylle avec Caramello, Octobre 2020"
+            }
+          },
+          {
+            "name": "Flo avec Toscane, Juin 2019",
+            "detail": "Pension paddock paradise",
+            "text": "Pension pour chevaux idéale pour tous. Différents choix de pension en fonction des besoins. L'endroit au milieu de la nature est super et toujours en amélioration (ça va faire 2 ans que je vais aider là-bas et qu'on y a placé notre jument). Les gérants, Myriam et Xavier sont juste au top, ils ont déjà fait tellement de choses géniales et ils continuent encore. Je recommande à 100%.",
+            "image": {
+              "src": "/images/photo-florine-b.jpg",
+              "alt": "Flo avec Toscane"
+            }
+          },
+          {
+            "name": "Theresa avec Cresta, Avril 2019",
+            "detail": "Pension paddock-boxe & paddock Trail",
+            "text": "Continuez comme ça ! Votre écurie est la meilleure ! A bientôt + Au revoir"
+          },
+          {
+            "name": "Agnès avec Toscane, Mars 2019",
+            "detail": "Pension paddock paradise",
+            "text": "Notre jument Toscane est arrivée à Oltingue il y a moins d'un an. Elle s'est vite adaptée à la vie en Paddock Paradise, un espace respectueux des besoins fondamentaux des chevaux. A la grande joie de notre fille, Toscane \"la sauvageonne\" est devenue calme et confiante, tant pour les soins que pour le travail auquel elle participe maintenant avec un réel plaisir. Notre fille également a connu un réel mieux-être auprès de Myriam et Xavier et au milieu des animaux de la ferme au cours d'un stage de plusieurs mois en 2018. Et nous apprécions beaucoup de pouvoir soigner notre jument de manière naturelle, notamment avec des vermifuges naturels.",
+            "image": {
+              "src": "/images/cheval-brun-couche-sable.jpg",
+              "alt": "Agnès avec Toscane, Mars 2019"
+            }
+          },
+          {
+            "name": "Sandra avec Cara, Mars 2019",
+            "detail": "Pension paddock paradise",
+            "text": "Le 1er Juillet 2018 Cara et moi sommes arrivées à l’écurie Horse naturally. Cara avait des problèmes de santé suite à une fourbure datant de 2016. Grâce à l’adaptation de Myriam la santé physique de Cara allait de mieux en mieux. Elle s’est stabilisée par les bons soins et a pu bénéficier au maximum d’une vie joyeuse répondant à ses besoins fondamentaux au sein d’un groupe pendant ses 8 derniers mois de vie. Je remercie Horse naturally pour les bons moments que nous avons pu vivre chez vous. Je souhaite tout de bon à Horse naturally et beaucoup de succès, de chance au sein de l’écurie. Avec amour,"
+          },
+          {
+            "name": "Cornelia avec Joya, Avril 2018",
+            "detail": "Pension paddock paradise",
+            "text": "Je suis totalement heureuse et reconnaissante d’avoir trouvé la pension Paddock Paradise chez Horse naturally ! Joya s’est transformée après la période d’intégration : elle est bien plus vivante, équilibrée et a simplement acquis davantage de joie de vivre et un rayonnement plus positif. Les trois trails reliés entre eux avec les différents points de foin et d’eau, les abris toujours propres, l’accès ponctuel au pré et le cours d’eau permettent à Joya de rester en mouvement et de toujours pouvoir se déplacer vers les chevaux avec lesquels elle souhaite aller. Nous estimons toutes les deux la bonne qualité du foin et de la paille car Joya est allergique au plus haut point. C’est un paradis pour elle et pour moi ce le sera également en raison des améliorations constantes des installations : après la superbe carrière vont suivre la nouvelle sellerie ainsi que le bar à plantes et le bac à sable. Myriam et Xavier œuvrent cœur & âme et sont à l’écoute. Ils sont ouverts à la nouveauté et aussi à trouver des solutions. Je peux compter sur eux. Ceci est extrêmement important pour moi pour pouvoir me sentir à l’aise et ainsi pouvoir partir en vacances tranquille. De plus, j’apprécie beaucoup l’ambiance, l’esprit d’entraide et d’ouverture entre propriétaires de chevaux. Les balades à faire sont également très jolies. Nous sommes rapidement sur des chemins de terre et de forêt – simplement dans la tranquillité de la nature."
+          },
+          {
+            "name": "Denise + Daniela avec Sarafina, Janvier 2018",
+            "detail": "Pension paddock paradise",
+            "text": "Notre jument Sarafina vit depuis juillet 2017 dans la pension Paddock Paradise chez Xavier et Myriam. Les différents trails proposent beaucoup d’alternance pour les chevaux avec la forêt, la rivière, les prés et les abris. Les chevaux vivent au sein d’une famille de chevaux où chacun a sa place. Sarafina est très équilibrée ici. Nous pouvons la sortir du groupe et la ramener à tout moment et sans problème. Avant ceci n’était pas possible sans stress et sans peur de la séparation. Xavier et Myriam s’occupent des chevaux avec beaucoup d’amour et de cœur. Ils tiennent compte des besoins des équidés comme de leurs propriétaires. Du beau foin et de l’eau fraîche sont toujours à disposition. Les nombreux abris généreusement paillés sont prisés par les chevaux pour leur sieste ou leur sommeil. Une belle carrière éclairée et un superbe environnement de balade sont également à disposition. Nous sommes contents d’être ici et Sarafina s’y sent très bien.",
+            "image": {
+              "src": "/images/denise-daniela-pferd.jpg",
+              "alt": "Denise + Daniela avec Sarafina, Janvier 2018"
+            }
+          },
+          {
+            "name": "Romy avec Melvin & bientôt Jac, Octobre 2017",
+            "detail": "Pension paddock paradise",
+            "text": "La première fois que j'ai vu l'écurie Naturally Horse, il n'y avait pas grand chose à part la **vision** de Myriam et Xavier. Mais j'ai su tout de suite que ce serait l'endroit idéal. Ou du moins qu'il y aurait beaucoup plus qu'alors. Parfait pour mon jeune senior atteint de PSSM ainsi que pour mon petit dernier. Il y a différents endroits de repos et du foin disponible 24h/24 dans des coins repas séparés. Les prés ne sont ouverts que durant quelques heures, mais presque tous les jours. Il y a une forêt, une colline et un ruisseau. Chacune **des pistes**de rêve a ses particularités. Cela n'est donc jamais ennuyeux car ces 3 pistes sont ouvertes pour tous les chevaux. En complément je vois aussi le super **environnement de balades à cheval et la communauté de propriétaires/cavaliers** qui, exactement comme la carrière existante - bientôt praticable par tous les temps et équipée de lumière et **d'un arrosage** - la sellerie et le rond le longe se développent lentement mais sûrement. Beaucoup d'idées comme **un club house, des aires de sable**, des grattoirs, un jardin d'herbes aromatiques et encore beaucoup d'éléments sont envisagés. C'est déjà un bel endroit, qui devient peu à peu un paradis. Pour le cheval et le cavalier."
+          },
+          {
+            "name": "Natascha avec Cadeau, Août 2017",
+            "detail": "Pension boxe + pré",
+            "text": "J’aime votre nature chaleureuse, la bonne ambiance, les grands boxes très clairs avec les padodcks, que les chevaux aillent longtemps au pré et aussi la belle qualité de votre foin et de votre paille. La carrière et l’environnement de balades sont super à cheval.",
+            "image": {
+              "src": "/images/natascha-pferd.jpg",
+              "alt": "Natascha avec Cadeau, Août 2017"
+            }
+          },
+          {
+            "name": "Olly avec Yoakom, Yalal & Hayati, Mars 2017",
+            "detail": "Pension pré avec abri & paddock",
+            "text": "Je suis maintenant chez Horse naturally à Oltingue et super heureuse. Myriam et Xavier sont compétents, honnêtes et à l'écoute du client. Je leur fais 100% confiance. La relation prix/qualité est entièrement confirmée. Mes chevaux sont calmes, en pleine forme et n'ont jamais été si bien accompagnés. Le paquet 100% sans soucis."
+          },
+          {
+            "name": "Simone avec Cimarron, Octobre 2016",
+            "detail": "Pension boxe + pré",
+            "text": "Myriam et Xavier s’occupent des chevaux avec beaucoup d’amour et de respect. Les prés sont bien grands, les chemins de balade débutent dès la porte de l’écurie franchie et maintenant la carrière est également terminée pour le travail à pied et pour monter à cheval. J’ai pu aller rassurée en vacances en sachant que mon cheval était dans de bonnes mains. Au tant que de besoin une couverture et un masque ont été mis à Cimarron. Selon souhait, des compléments alimentaires sont donnés en sus du bon foin. Celui qui aime le naturel et le calme est entre de bonnes mains ici !"
+          },
+          {
+            "name": "Christina avec Sophie, Mars 2016",
+            "detail": "Pension pré avec abri & paddock",
+            "text": "Je me suis décidée à mettre mon cheval Sophie dans une pension pré avec un abri. Dans ma recherche de l’écurie optimale je suis tombée sur l’écurie de Xavier et Myriam dans le magnifique Sundgau. Dès le premier instant j’ai été émerveillée par les prés. Leur grande taille mais aussi leur polyvalence m’ont convaincue. Une forêt, une rivière, des grands prés offrent aux chevaux de la variété et un lieu de vie répondant à leurs besoins fondamentaux. Oltigue est de surcroît le point de depart idéal pour de longues balades aventureuses. Loin de l’agitation et du bruit, les environs offrent une nature pure. Après une longue balade à cheval le club house vous invite à une belle conversation avec Xavier et Myriam. Ce sont deux propriétaires d’écurie attentionnés qui traitent les chevaux avec respect et acceptant les souhaits individuels des propriétaires de chevaux. Je suis contente d’avoir trouvé une si belle place pour Sophie.",
+            "image": {
+              "src": "/images/christiana-pferd.jpg",
+              "alt": "Christina avec Sophie, Mars 2016"
+            }
+          },
+          {
+            "name": "Cathrin avec Jac, Cimarron, Amy & Bill, Octobre 2015",
+            "detail": "Pension boxe + pré",
+            "text": "Nos 4 chevaux sont en pension chez Xavier et Myriam depuis le mois d’août et nous n’avons rien regretté. Nos quadrupèdes et nous-mêmes sommes traités avec beaucoup d’amour, d’engagement et de professionnalisme. Aucun souhait n’est malvenu, une réponse est apportée à chaque question et chaque demande satisfaite selon possibilités. Et tout ça dans une superbe écurie tenue dans les règles de l’art… Je mangerais également le foin 🙂 🙂 🙂 Nous nous réjouissons d’être ici et d’y passer un bon moment."
+          },
+          {
+            "name": "Sandra avec Cara, Juin 2015",
+            "detail": "Pension boxe + pré",
+            "text": "Ma jument Cara a été accueille par Myriam et Xavier de manière chaleureuse et attentionnée. Il est bien de savoir, en ma qualité de propriétaire, que Cara va bénéficier de soins et d’attention au top. Les balades sont magnifiques et très variées. Nous apprécions toujours une ballade en groupe avec nos amis de l’écurie."
+          },
+          {
+            "name": "Isabelle avec Fifty & Bunny, Juin 2015",
+            "detail": "Pension boxe + pré",
+            "text": "Mes chevaux sont très bien soignés; accès quotidien au pré, grands boxes paillés généreusement, du foin d’excellente qualité et surtout en quantité suffisante. Les chevaux sont traités individuellement et les besoins de chacun respectés. Les possibilités de balade sont superbes et l’atmosphère cordiale. Simplement super!!!"
+          },
+          {
+            "name": "Andrea avec Domenica, Mai 2015",
+            "detail": "Pension boxe + pré",
+            "text": "Je trouve super que notre Domenica puisse être traitée ici comme un individu à part entière, avec calme et de façon amicale et qu’il n’y ait pas de traitement de masse. Il est évident ici que les chevaux soient manipulés avec précaution, que les prés et l’écurie offrent la plus grande sécurité possible. Des faveurs telles que le changement de couverture, la pose du masque anti-mouches, etc. sont effectués avec plaisir sans qu’un supplément de prix ne soit demandé. L’atmosphère intime d’une petite écurie de propriétaires et des relations respectueuses ensemble sont très agréables.",
+            "image": {
+              "src": "/images/andrea-pferd.jpg",
+              "alt": "Andrea avec Domenica, Mai 2015"
+            }
+          },
+          {
+            "name": "Nathalie avec Nanuka, Mai 2015",
+            "detail": "Pension boxe + pré",
+            "text": "Soins attentionnés et individualisés. Accès quotidien au pré par tous les temps. Foin à discrétion"
+          }
+        ]
+      }
+    ],
+    "bandImage": {
+      "src": "/images/cheval-boit-riviere.jpg"
+    },
+    "seo": {
+      "title": "Pension chevaux  - Horse Naturally",
+      "description": "Horse Naturally a pour vocation d’offrir aux chevaux en pension une vie respectant leurs besoins fondamentaux de mouvement, de vie sociale et d’intégrité au sein d’un troupeau stable."
+    }
+  },
+  "de": {
+    "hero": {
+      "title": "Pferdepension mitten in der Natur",
+      "intro": "### **Horse Naturally** hat es sich zum Ziel gesetzt Pferden ein Leben zu ermöglichen, welches ihren **Grundbedürfnissen** nach Bewegung, sozialem Miteinander und Integrität entspricht."
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Unsere Pferdepension sind auf die Bedürfnisse der Pferde und die Wünsche der Besitzer abgestimmt. Sowohl für die, welche sich ein möglichst naturnahes Leben wünsche, aber auch für diejenigen, die nachts die Vorteile einer einzelnen Paddock Box bevorzugen.\n\nDie Pferde leben in kleinen Gruppen auf einem Trail mit befestigten Wegen und haben 24/7 Zugang zu sehr gutem Heu aus eigener Produktion. Der Zugang zum Gras ist eingeschränkt und Wasser wird aus verschiedenen Trinkmöglichkeiten angeboten."
+      },
+      {
+        "type": "checklist",
+        "tone": "pale",
+        "heading": "Unsere Besonderheiten",
+        "points": [
+          "Kleine Gruppen mit max. 8 Pferde die täglich draussen sind ohne im Schlamm zu stehen",
+          "Paddock Paradise Guesthouse-Unterkunft, inspiriert [von Jaime Jacksons Modell](https://paddockparadise.net/)",
+          "24/7 Zugang zu frischem qualitativen Heu (durch Netze) mit genügend Fress, Trink – und Schlafplätzen",
+          "Abwechslungsreiche Bewegungsanreize und Möglichkeiten durch die natürliche und wilde Umgebung",
+          "Optimale Bedingungen, um die Gefahr von Hufrehe, Koliken und Arthrose zu vermindern",
+          "Eine herrliche Umgebung für abwechslungsreiche Ausritte direkt vor der Tür",
+          "Auf Wunsch individuelle Fütterung des Pferdes",
+          "Freie Wahl von Tierarzt, Hufpfleger, Reitlehrer etc.",
+          "Alternative Möglichkeiten zur konventionellen Veterinärmedizin sind gerne gesehen",
+          "Barhufpferde erwünscht",
+          "Keine Impfpflicht und keine strategische Entwurmung -> Vierteljährliche Kot-Probe",
+          "Natürliche Parasiten Regulation oder chemische Wurmkur",
+          "Freundliche und kameradschaftliche Atmosphäre",
+          "Gewissenhaftes professionelles Team mit guten Pferdekenntnissen",
+          "Sehr sorgfältige Arbeit",
+          "Saubere Wassertränker",
+          "Zugang zum Fluss",
+          "Große Schlaf- und Bewegungsräume",
+          "Täglicher Kontakt mit jedem Pferd",
+          "Tägliches Aufsetzen und Abnehmen der Masken",
+          "Bei Bedarf Desinfektion von Wunden und Verletzungen, die den Pferdebisitzer gemeldet werden",
+          "Zusätzliche kostenpflichtige Pflege und Dienstleistungen",
+          "3-stufiger Elektrozaun in sehr gutem Zustand und mit Stromanschluss",
+          "Unterbringung vor Ort, umfassende Zugangsüberwachung"
+        ],
+        "resultsHeading": "Ergebnisse ?",
+        "results": [
+          "Pferde, die ihr wahres Wesen offenbaren",
+          "Glückliche Pferde = glückliche Besitzer"
+        ]
+      },
+      {
+        "type": "split",
+        "heading": "Um Ihre Erwartungen zu erfüllen, bieten wir",
+        "body": "- Die Pension [Paddock Paradise](#paddock-paradise) für 2 Wallachegruppe\n- Pension [Paddock-Boxe & Paddock-Trail](#paddock-boxes) für 1 Stutengruppe\n- Die Pension [Paddock Paradise Rütle](#paddock-rutle) für Stutfohlen/Stuten in Rente\n- Privat Pension «[Paddock de la Carrière](#paddock-carriere)» Heutzutage Komplett",
+        "imageSide": "left",
+        "imageSize": "small"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-paradise",
+        "tone": "green",
+        "imageSide": "left",
+        "heading": "Pferdepension Paddock Paradise",
+        "facts": "- **1x Barhuf Gruppe mit 6 Plätze**\n- **1x Barhuf/Duplos Gruppe mit 6 bis 8 Plätze**\n- **24 Stunden draussen, das ganze Jahr lang**\n\n495 € inkl. MwSt. Monat/Pferd\nKaution: 1 Monat",
+        "body": "Die Pension Paddock Paradise bietet Pferden ein Leben, **das ihren Grundbedürfnissen möglichst nahekommt**. Sie leben das ganze Jahr 24 Stunden am Tag im Freien. Sie laufen auf mehr als 1 km befestigten Wegen (Schotter, Sand und Erde), die sich stellenweise auf grosse Flächen erweitern.\n\nMehrere Arten von hohen Bäumen und Hecken säumen dem Bach entlang die Wege. Sie bieten viel natürlichen Schatten und Möglichkeiten für die Pferde daran zu knabbern und sich zu beschäftigen.\n\nEs stehen Unterstände mit Liegeflächen – mit Stroh aus eigener Produktion – sowie verschiedene Salz-, Wasser- und Futterstellen zur Verfügung. Der Zugang zum **Gras** auf den Koppeln **ist begrenzt**.",
+        "buttonLabel": "Besichtigen",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-boxes",
+        "tone": "pale",
+        "imageSide": "right",
+        "heading": "Pferdepension Paddock-Boxes",
+        "subheading": "& Paddock Trail",
+        "facts": "- **Stutengruppe mit 5 bis 6 Plätze**\n- **Tagsüber in der Gruppe draussen auf dem Trail**\n- **Nachts in der eigenen Paddock Box**\n\n495 € inkl. MwSt. Monat/Pferd\nKaution: 1 Monat",
+        "body": "Die Pension Paddock Box bietet den Pferden individuellen Raum und ideale Erholung. Die Pferde leben tagsüber in einer kleinen **Gruppe auf einem grossen Trail mit befestigten Wegen** (Schotter, Sand und Erde).\n\nSie profitieren vom Schatten der hohen Bäume und der Kühle des Flusses **mit mehreren Heu- und Wasserstellen**. Der Zugang zur Weide ist eingeschränkt. Die Lage der Weiden ermöglichen es ihnen in der Nähe der Pferde im Paddock Paradise zu grasen.\n\nDank der verschiedenen Baumarten auf ihrem Weg entlang des Baches können **sie Äste und Blätter knabbern**. Nachts profitieren sie von der Ruhe in einer eigenen grossen Paddock-Box.",
+        "buttonLabel": "Besichtigen",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-rutle",
+        "tone": "sage",
+        "imageSide": "left",
+        "heading": "Pferdepension Paddock Paradise Rütle",
+        "facts": "- **10 bis 12 Plätze für eine gemischte Herde mit Pferde ab 12 Monate alt**\n- **Garantierte Ruhe**\n- **Zusätzliche kostenpfligtige Pflege und Dienstleistungen (Ausbildung, zusätzliches Futter, verschiedene Pflege)**\n\n414 €/Monat/Pferd",
+        "body": "Diese Pension verfügt über **einen befestigten, sandigen und kreisförmigen Trail von ca. 650 Metern.**\n\nEr verbindet der **große Paddock** mit den **Unterständen an die verschiedenen Heustellen im schatten der großen Bäume entlang des Flusses über Salz und Wassertränke.**\n\nAuf dieser Strecke haben die Pferde zudem Zugang zu verschiedenen Bäume, deren Blätter sie besonders im Herbst suchen. Die Frische des Flusses wird auch geschätzt. Zugang zum Gras verlängert in der schöne Jahreszeit.\n\nAußerdem, empfängt dieser Ort die Aktivitäten des **EquiConnected**-Vereins und wird im Jahr 2026 den Bau eines **Round PEN** sehen.",
+        "buttonLabel": "Besichtigen",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "offer",
+        "anchor": "paddock-carriere",
+        "tone": "olive",
+        "imageSide": "right",
+        "heading": "Privater Offenstall « Paddock de la carrière » (komplett)",
+        "facts": "- **2 Plätze**\n- **Privater Raum / Idealer Komfort**\n- **Zugang zu zwei grossen Wiesen / Weidezeit nach Vereinbarung**",
+        "body": "Die private Pension „Paddock de la Carrière“ **profitiert von ihrer zentralen Lage neben den Reitanlagen**: Reitplatz, Roundpen, Mountain Trail, Putzplatz, Dusche, Reiterstübli und Toilette.\n\nSie verfügt über einen Holzunterstand, der sich auf einem grossen Paddock befindet, der mit einer Heuraufe und einem Wassertank ausgestattet ist.\n\nDie Pferde haben direkten und privaten Zugang zu zwei grossen Wiesen.\n\nDie Weidezeit kann so individuell vereinbart werden.",
+        "buttonLabel": "Besichtigen",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "table",
+        "columns": [
+          "Paddock-boxes",
+          "Paddock \"de la Carrière\"",
+          "Paddock Paradise",
+          "PP Rütle"
+        ],
+        "rows": [
+          {
+            "label": "Barfuß",
+            "cells": [
+              "Duplos akzeptiert",
+              "Zur Auswahl",
+              "Ja / Duplos akzeptiert",
+              "Ja"
+            ]
+          },
+          {
+            "label": "Impfungspflicht",
+            "cells": [
+              "Keine",
+              "Keine",
+              "Keine",
+              "Keine"
+            ]
+          },
+          {
+            "label": "Kotprobe (auf Kosten des Eigentümers)",
+            "cells": [
+              "Vierteljährlich",
+              "Vierteljährlich",
+              "Vierteljährlich",
+              "Vierteljährlich"
+            ]
+          },
+          {
+            "label": "Parasiten/Wurmmittelregulierung",
+            "cells": [
+              "Zur Auswahl",
+              "Zur Auswahl",
+              "Zur Auswahl",
+              "Zur Auswahl"
+            ]
+          },
+          {
+            "label": "Zugang zu Gras",
+            "cells": [
+              "Eingeschränkt",
+              "Zu definieren",
+              "Eingeschränkt",
+              "Eingeschränkt"
+            ]
+          },
+          {
+            "label": "Gruppenleben",
+            "cells": [
+              "Im Tag durch",
+              "Dauerhaft",
+              "Dauerhaft",
+              "Dauerhaft"
+            ]
+          },
+          {
+            "label": "Zugriff auf verschiedene Fasern",
+            "cells": [
+              "freien Zugang",
+              "Verteilt",
+              "freien Zugang",
+              "freien Zugang"
+            ]
+          },
+          {
+            "label": "Zugang zu Sportanlagen",
+            "cells": [
+              "80 m entfernt",
+              "20 m entfernt",
+              "300 m entfernt",
+              "700 m entfernt"
+            ]
+          },
+          {
+            "label": "Nahrungsergänzungsmittel täglich gegeben",
+            "cells": [
+              "Auf Kosten des Pferdebesitzers",
+              "Auf Kosten des Pferdebesitzers",
+              "Auf Kosten des Pferdebesitzers",
+              "Auf Kosten des Pferdebesitzers"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "tiles",
+        "tone": "pale",
+        "heading": "Infrastruktur",
+        "items": [
+          {
+            "text": "Reitplatz 20m x 40m, beleuchtet, bewässert, regelmäßig geegt und fast ganzjährig nutzbar"
+          },
+          {
+            "text": "Roundpen, ca. 15m Durchmesser, bewässert, regelmäßig geegt und fast ganzjährig nutzbar"
+          },
+          {
+            "text": "Mountain Trail Parcours von ca. 25 Hindernisse"
+          },
+          {
+            "text": "Putzplatz"
+          },
+          {
+            "text": "Waschplatz"
+          },
+          {
+            "text": "Sattelbereich mit grossen Einzelschränken und Auflagen für Decken"
+          },
+          {
+            "text": "Komfortable Trockentoilette für die Reiter*innen"
+          },
+          {
+            "text": "Sitzgelegenheit in der Sonne"
+          },
+          {
+            "text": "Reiterstübli"
+          },
+          {
+            "text": "Parkplatz für Hänger und Autos mit einfacher Zugang"
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "heading": "FQA",
+        "items": []
+      },
+      {
+        "type": "testimonials",
+        "tone": "pale",
+        "heading": "Kundenmeinungen",
+        "items": [
+          {
+            "name": "Brigitte mit Stacy, dezember 2024",
+            "detail": "Pferdepension Paddock-Boxes & Paddock Trail",
+            "text": "Ein leichtfutteriges Pony, das nicht ständig auf der Weide stehen soll, aber trotzdem nicht den ganzen Tag in der Boxe verbringt. Wie soll das gehen? Ich habe die Lösung gefunden: \"Horse Naturally\" Paddock Paradies. Myriam und Xavier kümmern sich außerordentlich gut und die Anlage ist immer top sauber. Noch nie habe ich unsauberes Wasser oder schlecht gemistete Boxen erlebt. Meine Stacy lebt im Trakt mit den anderen Stuten und genießt über Nacht die Ruhe in den dortigen Boxen. Morgens marschieren alle in völliger Ruhe und ohne Hektik auf den Trail, wo sie den Tag verbringen, sich bewegen und herrlich von vielseitigen Strukturen des Terrains, schattenspendenden Bäumen und munter plätscherndem Bach profitieren können. Heu im Netz steht immer zur Verfügung und während ca. 7 Monaten/Jahr zusätzlich ca. 4h Weide täglich. Schön dort angekommen zu sein, herzlichsten Dank, auch für die immer netten Worte, liebe Myriam und Xavier !!!",
+            "image": {
+              "src": "/images/stacy-cheval.jpg",
+              "alt": "Brigitte mit Stacy"
+            }
+          },
+          {
+            "name": "K Town Queen mit Jay Jay, Juni 2022",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Ein wunderschöner Stall, mit vielen bewegungsmöglichkeiten. Stallbesitzer sind sehr zuvorkommend und haben ein offenes Ohr bei ideen. Bin sehr zufrieden.",
+            "image": {
+              "src": "/images/portrait-k-town-queen.jpg",
+              "alt": "K Town Queen mit Jay Jay"
+            }
+          },
+          {
+            "name": "Claudia mit Lucky Luke, Juli 2021",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Seit gut 3 Monaten leben unsere Pferde im Naturally Horse Paradise. Sie haben sich sehr schnell und gut eingelebt. Die kleine Gruppe von Wallachen hat sich gut vermischt. Die ruhige, friedliche und freundliche Atmosphäre entfaltet ihre Wirkung und färbt auf Pferde und Besitzer ab. Von Anfang an fühlt man sich sehr willkommen . Die Pferde sind sehr entspannt und erkunden neugierig den Trail auf der Suche nach abwechslungsreichem Futter. Die Zeit auf den saftigen Weiden werden in vollen Zügen genossen. Von Myriam, Mylène und Xavier werden die Pferde liebevoll betreut und versorgt. Nach und nach erkunden wir die schöne Umgebung beim spazieren oder ausreiten. Wir sind sehr glücklich diesen Ort der Ruhe gefunden zu haben! Glückliche Pferde = glückliche Besitzer!",
+            "image": {
+              "src": "/images/claudias-pferd.jpg",
+              "alt": "Claudia mit Lucky Luke, Juli 2021"
+            }
+          },
+          {
+            "name": "Sibylle mit Cramello, Oktober 2020",
+            "detail": "Pferdepension Paddock-Boxe + Weide",
+            "text": "Kleine aber feine Pferdepension, grosszügiger, sehr saubere und heller Stall und gepflegte Weiden. Die Pferde werden mit viel Hingabe und Liebe betreut und die Ambiente im Stall ist von Ruhe, Freundlichkeit und gegenseitiger Toleranz geprägt. Ich schätze die zweckmässige und immer verfügbare Infrastruktur (beleuchteter Reitplatz, Roundpen und Duschplatz) genauso wie das vor der Tür liegende vielseitige Reitgebiet. Ehrlichkeit und Vertrauen werden von den Besitzern gelebt und es wird in jeder Situation mit viel Ideenreichtum nach Lösungen gesucht. Ich würde immer wieder hier her kommen! Danke für alles!",
+            "image": {
+              "src": "/images/sibylle-pferd.jpg",
+              "alt": "Sibylle mit Cramello, Oktober 2020"
+            }
+          },
+          {
+            "name": "Theresa mit Cresta, April 2019",
+            "detail": "Pferdepension Paddock-Boxe & Paddock Trail",
+            "text": "Macht weiter so! Euer Stall ist der Beste! Bis bald + Au revoir"
+          },
+          {
+            "name": "Agnès mit Toscane, März 2019",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Eine Haltung die die Grundbedürfnisse der Pferde respektiert. Zur Freude unserer Tochter ist die \"wilde\" Toscane ruhig und selbstbewusst geworden, sowohl für die Pflege als auch für die Arbeit, mit der sie sich nun wirklich vergnügt. Auch bei Myriam und Xavier und bei den Nutztieren hat sich unsere Tochter während einer mehrmonatigen Ausbildungszeit im Jahr 2018 sehr wohl gefühlt. Und wir wissen es wirklich zu schätzen, dass wir unsere Stute auf natürliche Weise behandeln können, insbesondere mit natürlichen Entwurmungsmitteln.",
+            "image": {
+              "src": "/images/cheval-brun-couche-sable.jpg",
+              "alt": "Agnès mit Toscane, März 2019"
+            }
+          },
+          {
+            "name": "Sandra mit Cara, März 2019",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Am 1. Juli 2018 sind Cara und ich im Horse naturallys Paddock Paradise eingezogen. Cara hatte Gesundheitliche Probleme nach eine Hufrehe die sie in 2016 gemacht hat. Dank der flexieblen Art von Myriam ging es Cara körperlich als wie besser. Sie wurde durch die gute Betreuung stabil und konnte die letzten 8 Monate ihres Leben in vollen Zügen ein sehr pferdegerechtes glückliches Pferdeleben führen in der Herde. Ich bedanke mich bei Horsenaturally für die schöne Zeit die wir bei ihnen noch verbringen durften. Ich wünsche Horsenaturally alles gut und viel Erfolg, Glück auf dem Hof. Alles Liebe,"
+          },
+          {
+            "name": "Cornelia mit Joya, April 2018",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Ich bin total glücklich und dankbar, dass ich das Paddock Paradise bei Horse naturally gefunden habe! Joya hat sich nach der Eingliederungszeit verändert: sie ist viel lebendiger, ausgeglichener und hat einfach mehr Lebensfreude und eine positivere Ausstrahlung bekommen. Die drei miteinander verbundenen Trails mit den diversen Heu- und Wasserstationen, die immer sauberen Unterstände, die stundenweise geöffneten Weiden und der Bach sorgen dafür, dass Joya in Bewegung bleibt und immer zu den Pferden gehen kann, zu denen sie gerade gehen will. Die gute Qualität des Heus und Strohs schätzen wir beide, da Joya die höchste Allergiestufe hat. Es ist ein Paradies für sie und für mich wird es auch eins werden, da konstant die Infrastruktur verbessert wird: nach dem tollen Reitplatz folgen u.a. noch das Roundpen, die neue Sattelkammer sowie die Kräuter- und Liegeplätze. Myriam und Xavier sind stets mit Herzblut dabei und haben ein offenes Ohr. Sie sind offen für Neues und für Lösungsfindungen. Ich kann mich auf sie verlassen, dies ist extrem wichtig für mich, um mich wohlfühlen zu können und somit auch ruhig in die Ferien gehen zu können. Zudem schätze ich die Stimmung, das Helfen und die Offenheit unter den Pensionären sehr. Das Ausreitgebiet ist auch sehr schön, wir sind sehr schnell auf Feld- und Waldwegen – einfach in der ruhigen Natur."
+          },
+          {
+            "name": "Denise und Daniela mit Sarafina, Januar 2018",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Seit Juli 2017 lebt unsere Stute Sarafina im Padock Paradise bei Xavier und Myriam Hertzog. Die verschiedenen Trails bieten mit Wald, Bach,Weiden und Unterständen viel Abwechslung für die Pferde. Die Pferde leben in einer Pferdefamilie, wo jeder seinen Platz hat. Sarafina ist hier sehr ausgeglichen und wir können sie jederzeit ohne Probleme von der Herde trennen und wieder zurückbringen. Vorher war das ohne Stress und Trennungsangst nicht möglich. Xavier und Myriam versorgen die Pferde mit sehr viel Liebe und Herzblut und gehen auf die Bedürfnisse der Vierbeiner und die Wünsche der Besitzer ein. Schönes Heu und frisches Wasser stehen immer zur Verfügung. Die zahlreichen Unterstände sind mit viel Stroh eingestreut und werden von den Pferden gerne als Schlaf- und Ruheplätze angenommen. Ein schöner beleuchteter Reistplatz und ein tolles Reitgelände stehen ebenfalls zur Verfügung. Wir sind gerne hier und Sarafina fühlt sich sehr wohl.",
+            "image": {
+              "src": "/images/denise-daniela-pferd.jpg",
+              "alt": "Denise + Daniela mit Sarafina, Januar 2018"
+            }
+          },
+          {
+            "name": "Romy mit Melvin & bald Jac, Oktober 2017",
+            "detail": "Pferdepension Paddock Paradise",
+            "text": "Als ich zum ersten mal den Pensionsstall Naturally Horse besuchte gab es ausser der Vision von Myriam und Xavier nicht viel. Ich wusste aber sofort das ist es! Oder wird es vielmehr werden. Perfekt für meinen rangniedrigen Senior mit PSSM wie auch für meinen noch rohen Jungspund. Es hat verschiedene Schlafplätze und 24h Heu an verteilten Fressplätzen. Die Weiden sind immer nur ein paar Stunden offen dafür quasi Täglich. Es hat Wald, einen Berg und einen Bach. Jeder der 3 Paradies Trails hat seine Eigenheiten. So wird es nie langweilig da diese 3 Trails für alle Pferde offen sind. Als Supplement sehe ich das tolle Reitgelände und die Stallgemeinschaft welche sich genau wie das Rundherum bestehend aus Allwetter-Reitplatz mit Licht und Bewässerung, der Sattelkammer und dem Roundpen langsam aber sicher entwickelt. Viele Ideen wie Reiterstüble, Sandkasten, Kratzbäume und Kräutergarten und noch vieles mehr sind angedacht. Es ist schon jetzt ein schöner Ort und wird peux-a-peux zum Paradies. Für Pferd und Reiter."
+          },
+          {
+            "name": "Natascha mit Cadeau, August 2017",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "*Mir gefällt Eure herzliche Art, die gute Atmosphäre. Die grossen und hellen Boxen mit den Paddocks. Das die Pferde viel auf die Weide kommen und auch die gute Qualität von Eurem Heu und Stroh. Der Reitplatz und das Gelände ist super zum reiten.*",
+            "image": {
+              "src": "/images/natascha-pferd.jpg",
+              "alt": "Natascha mit Cadeau, August 2017"
+            }
+          },
+          {
+            "name": "Olly mit Yohakom, Yalal & Hayati, März 2017",
+            "detail": "Offenstall mit Paddock",
+            "text": "Meine 3er Hengstgruppe steht seit Dezember 2016 bei Horse Naturally in Oltingue. Seit die Jungs dort sind, bin ich sehr glücklich. Myriam und Xavier sind kompetent, ehrlich und haben immer ein offenes Ohr für die Bedürfnisse ihrer Kunden. Ich vertraue ihnen zu 100% und das Preis-Leistungsverhältnis stimmt vollkommen. Meine Pferde sind ruhig, in Topform und wurden noch nie so engagiert und liebevoll betreut. Das vollständige sorgenfrei-Paket."
+          },
+          {
+            "name": "Simone mit Cimarron, Oktober 2016",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "Myriam und Xavier versorgen die Pferde mit viel Liebe und Respekt. Die Weiden sind schön groß, das Ausreitgelände beginnt direkt ab dem Stall und nun ist der Sandplatz für Bodenarbeit und Reiten fertig geworden. Ich konnte beruhigt in den Urlaub fahren und wissen, dass mein Pferd in guten Händen ist. Nach Bedarf wurden Cimi im Sommer Fliegendecke und –maske angezogen, auf Wunsch wird eigenes Futter zum guten Heu zugefüttert. Wer es natürlich und ruhig mag, ist hier gut aufgehoben!"
+          },
+          {
+            "name": "Christina mit Sophie, März 2016",
+            "detail": "Offenstall mit Paddock",
+            "text": "*Ich habe mich entschieden mein Pferd Sophie auf einer Aussenweide mit Unterstand unterzubringen. Auf der Suche nach dem optimalen Stall bin ich auf den Pensionsstall von Xavier und Myriam im wunderschönen Sundgau gestossen. Vom Ersten Augenblick war ich begeistert von den Weiden. Die Grösse sowie die Vielseitigkeit der Weiden hat mich überzeugt. Wald und Fluss sowie grosse Wiesen bieten den Pferden Abwechslung und ein artgerechtes zu Hause. Oltingue ist zudem der ideale Ausganspunkt für ausgedehnte und abenteuerliche Ritte. Abseits von Hektik und Lärm bietet die Umgebung, Natur pur. Nach einem ausgedehnten Ritt läd das Stübli zu einem netten Schwatz mit Xavier und Myriam ein. Die beiden sind sehr führsorgliche Stallbesitzer, sie gehen respektvoll mit den Pferden um und akzeptieren die individuellen Wünsche der Pferdebesitzer-/innen. Ich bin froh so einen tollen Platz für Sophie gefunden zu haben.*",
+            "image": {
+              "src": "/images/christiana-pferd.jpg",
+              "alt": "Christina mit Sophie, März 2016"
+            }
+          },
+          {
+            "name": "Cathrin mit Jac, Cimarron, Amy & Bill, Oktober 2015",
+            "detail": "Pferdepension Paddock-Boxe + Weide",
+            "text": "Seit August haben wir unsere 4 Pferde bei Xavier und Myriam in Pension und haben das keinen Tag bereut. Mit sehr viel Liebe ,Engagement und Professionalität werden unsere 4.Beiner und auch wir versorgt. Kein Wunsch ist zuviel , jede Frage wird beantwortet und jeder Bitte nach Möglichkeit nachgekommen. Und das alles bei supertoller ,artgerechter Haltung.....das Heu würde ich auch Essen :-))) Wir freuen uns hier zu sein und auf ein tolle Zeit."
+          },
+          {
+            "name": "Sandra mit Cara, Juni 2015",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "Meine Stute Cara wurde von Myriam und Xavier herzlich und fürsorglich aufgenommen, es ist schön für mich als Besitzerin zu wissen, das Cara absolut top betreut und umsorgt wird. Das Reitgebiet ist wunderschön und sehr abwechslungsreich. Wir genießen immer mal wieder ein Gruppen Ausritt mit unseren Stall Freunden."
+          },
+          {
+            "name": "Isabelle mit Fifty & Bunny, Juni 2015",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "Meine Pferde werden sehr gut versorgt; täglicher Weidegang, saubere und grosszügig eingestreute Boxen, Raufutter in hervorragender Qualität und vor allem reichlich. Auf die Pferde wird individuell eingegangen und jedes nach seinen Bedürfnissen betreut. Das Reitgebiet ist klasse und die Atmosphäre ist herzlich. Einfach Super!!!"
+          },
+          {
+            "name": "Andrea mit Domenica, Mai 2015",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "Ich finde es schön, dass unsere Domenica hier ruhig und freundlich als Individuum behandelt wird und keine Massenabfertigung stattfindet. Es ist hier selbstverständlich, dass vorsichtig mit den Pferden umgegangen wird, dass Weiden und Stall grösstmögliche Sicherheit bieten. Gefälligkeiten wie Decken wechseln, Fliegenhauben anziehen etc. werden gerne gemacht, ohne dass ein Aufpreis verlangt wird. Die persönliche Atmosphäre einer kleinen Stallgemeinschaft und ein respektvoller Umgang miteinander sind sehr angenehm.",
+            "image": {
+              "src": "/images/andrea-pferd.jpg",
+              "alt": "Andrea mit Domenica, Mai 2015"
+            }
+          },
+          {
+            "name": "Nathalie mit Nanuka, Mai 2015",
+            "detail": "Pferdepension Boxe + Weide",
+            "text": "Liebevolle und individuelle Betreuung täglicher Weidegang bei jedem Wetter. Raufutter à discretion."
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Pferdepension  - Horse Naturally",
+      "description": "Horse Naturally hat sich zum Ziel gesetzt, Pferden in Pension ein Leben zu bieten, das ihre Grundbedürfnisse nach Bewegung, sozialem Leben und Integrität in einer stabilen Herde respektiert."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "label": "Les besoins fondamentaux du cheval – santé équine alternative",
+  "fr": {
+    "date": "2022-02-27",
+    "title": "Les besoins fondamentaux du cheval – santé équine alternative",
+    "excerpt": "Dans un contexte de destruction de l'environnement naturel, 2 jours animés par un vétérinaire équin spécialisé, pour appréhender les clés du soin au naturel - notamment la régulation parasitaire - afin de permettre à son cheval de vivre longtemps ET en santé. Date à définir.",
+    "image": {
+      "src": "/images/cheval-blanc-mange.jpg",
+      "alt": "Paddock Paradise : Cheval mange arbre fourrager"
+    },
+    "body": "Dans un contexte de destruction de l’environnement naturel, 2 jours animés par un vétérinaire équin spécialisé, pour appréhender les clés du soin au naturel – notamment la régulation parasitaire – afin de permettre à son cheval de **vivre longtemps ET en santé**.\n\nDate à définir.",
+    "buttonLabel": "PRÉ-INSCRIPTION",
+    "buttonHref": "/contact"
+  },
+  "de": {
+    "date": "2022-02-27",
+    "title": "Nächstens: Die Grundbedürfnisse des Pferdes – auf Französisch",
+    "excerpt": "2 Tage unter der Leitung eines spezialisierten Pferdetierarztes, um die Schlüssel der natürlichen Pflege, insbesondere der Parasitenregulierung, zu verstehen. Und um seinem Pferd ein langes & gesundes Leben ermöglichen. Datum noch nicht definiert",
+    "body": "2 Tage unter der Leitung eines spezialisierten Pferdetierarztes, um die Schlüssel der natürlichen Pflege, insbesondere der Parasitenregulierung, zu verstehen. Und um seinem Pferd ein langes & gesundes Leben ermöglichen.\n\nDatum noch nicht definiert",
+    "buttonLabel": "VORANMELDUNG",
+    "buttonHref": "/contact"
+  }
+}

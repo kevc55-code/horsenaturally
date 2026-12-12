@@ -1,0 +1,49 @@
+# Builds the static site and publishes it to GitHub Pages on every push to
+# main, including the commits Pages CMS makes when someone saves.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Preview at kevc55-code.github.io/horsenaturally, hidden from search engines.
+      # On going live at horsenaturally.com: empty BASE_PATH, SITE_URL
+      # https://horsenaturally.com, NOINDEX "0", and add public/CNAME.
+      NEXT_PUBLIC_BASE_PATH: /horsenaturally
+      NEXT_PUBLIC_SITE_URL: https://kevc55-code.github.io/horsenaturally
+      NEXT_PUBLIC_NOINDEX: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build:site
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

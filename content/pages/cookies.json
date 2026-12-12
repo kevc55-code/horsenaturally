@@ -1,0 +1,57 @@
+{
+  "label": "Cookies",
+  "fr": {
+    "layout": "legal",
+    "hero": {
+      "title": "Politique de gestion des cookies"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "La gestion des cookies",
+        "body": "Les cookies sont de petits fichiers texte qu’un site peut enregistrer sur votre ordinateur ou votre téléphone.\n\n**Le site Horse naturally ne dépose aucun cookie** : ni mesure d’audience, ni publicité, ni réseau social. Il n’y a donc rien à accepter ni à refuser, et aucun bandeau de cookies ne s’affiche."
+      },
+      {
+        "type": "text",
+        "heading": "Contenus extérieurs chargés à la demande",
+        "body": "Certains éléments viennent de services extérieurs. Ils ne se chargent que si vous cliquez dessus :\n\n- **La carte Google Maps** de la page Contact : le bouton « Afficher la carte » la charge depuis Google, qui peut alors déposer ses propres cookies ([règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr)).\n- **Les vidéos YouTube ou Vimeo**, lorsqu’une page en contient : elles ne se chargent qu’au clic sur le bouton de lecture.\n\nLe lien Facebook ouvre simplement la page Facebook de Horse naturally ; aucun module Facebook n’est intégré au site."
+      },
+      {
+        "type": "text",
+        "heading": "Gérer les cookies",
+        "body": "Les navigateurs proposent différentes méthodes pour bloquer et supprimer les cookies. Vous pouvez modifier les paramètres de votre navigateur pour bloquer ou supprimer les cookies. Pour en savoir plus, visitez [le site de la CNIL](https://www.cnil.fr/fr/cookies-les-outils-pour-les-maitriser)."
+      }
+    ],
+    "seo": {
+      "title": "Politique de gestion des cookies - Horse Naturally",
+      "description": "Horse naturally ne dépose aucun cookie de statistiques ni de publicité. La carte Google Maps et les vidéos ne se chargent que si vous cliquez dessus."
+    }
+  },
+  "de": {
+    "layout": "legal",
+    "hero": {
+      "title": "Cookie-Verwaltungsrichtlinie"
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "heading": "Cookies",
+        "body": "Cookies sind kleine Textdateien, die eine Website auf Ihrem Computer oder Telefon speichern kann.\n\n**Die Website von Horse naturally setzt keine Cookies**: keine Besucherstatistik, keine Werbung, keine sozialen Netzwerke. Es gibt daher nichts zu akzeptieren oder abzulehnen, und es erscheint kein Cookie-Banner."
+      },
+      {
+        "type": "text",
+        "heading": "Externe Inhalte, die erst auf Klick geladen werden",
+        "body": "Einige Elemente stammen von externen Diensten. Sie werden erst geladen, wenn Sie darauf klicken:\n\n- **Die Google-Maps-Karte** auf der Kontaktseite: Die Schaltfläche „Karte anzeigen“ lädt sie von Google, das dann eigene Cookies setzen kann ([Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de)).\n- **YouTube- oder Vimeo-Videos**, wenn eine Seite welche enthält: Sie werden erst beim Klick auf die Wiedergabetaste geladen.\n\nDer Facebook-Link öffnet lediglich die Facebook-Seite von Horse naturally; auf der Website ist kein Facebook-Modul eingebunden."
+      },
+      {
+        "type": "text",
+        "heading": "Cookies verwalten",
+        "body": "Browser bieten verschiedene Möglichkeiten, Cookies zu blockieren und zu löschen. Sie können die Einstellungen Ihres Browsers entsprechend ändern. Mehr dazu auf [der Website der CNIL](https://www.cnil.fr/fr/cookies-les-outils-pour-les-maitriser) (auf Französisch)."
+      }
+    ],
+    "seo": {
+      "title": "Cookie-Verwaltungsrichtlinie - Horse Naturally",
+      "description": "Horse naturally setzt keine Statistik- oder Werbe-Cookies. Die Google-Maps-Karte und Videos werden erst geladen, wenn Sie darauf klicken."
+    }
+  }
+}

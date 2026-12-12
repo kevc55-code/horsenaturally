@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #323335;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-poppins), Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.prose-body p {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.prose-body ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.prose-body li {
+  margin-bottom: 0.4rem;
+  line-height: 1.7;
+}
+
+.prose-body strong {
+  font-weight: 700;
+}
+
+.prose-body a {
+  color: #434d2e;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.prose-body a:hover {
+  color: #82a731;
+}
+
+/* Text on the green and dark olive bands */
+.on-dark .prose-body,
+.on-dark .prose-body p,
+.on-dark .prose-body li,
+.on-dark .prose-body strong {
+  color: #fff;
+}
+
+.on-dark .prose-body a {
+  color: #fff;
+}
+
+/* Light cards placed on a green band go back to dark text */
+.on-dark .on-light .prose-body,
+.on-dark .on-light .prose-body p,
+.on-dark .on-light .prose-body li,
+.on-dark .on-light .prose-body strong {
+  color: #323335;
+}
+
+.on-dark .on-light .prose-body a {
+  color: #434d2e;
+}

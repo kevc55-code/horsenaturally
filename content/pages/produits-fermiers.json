@@ -1,0 +1,173 @@
+{
+  "label": "Produits fermiers",
+  "fr": {
+    "hero": {
+      "title": "Les produits fermiers de la ferme de l’ancienne scierie",
+      "intro": "### Si la pension pour chevaux est aujourd’hui l’activité principale de la ferme, **la polyculture-élevage** de moutons en est l’**activité originelle**avec l’ancienne scierie familiale.",
+      "image": {
+        "src": "/images/champs-foin.jpg",
+        "alt": "Un grand champ avec des bottes de foins"
+      }
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "**Les produits fermiers**, c’est la « spécialité » de Xavier. Il propose ses moutons essentiellement pour leur viande. Les productions excédentaires de foin, regain, paille, céréales et maïs mais aussi le bois de chauffage issu de forêts locales sont également vendus. Les productions de Xavier sont reconnues par de nombreux clients depuis plusieurs décennies, tant son savoir-faire est garant de qualité.\n\nDe plus, Xavier est un excellent créateur-transformateur **en recyclant des matériaux** auxquels il donne une seconde vie.\n\nCette polyvalence apporte de nombreux bénéfices à l’ensemble du domaine."
+      },
+      {
+        "type": "text",
+        "tone": "olive",
+        "align": "center",
+        "heading": "Tous nos produits fermiers sont disponibles à la vente",
+        "body": "Informations, commandes et réservations :\n\n**Xavier Wittig +33 (0)6 75 54 21 62**",
+        "buttonLabel": "Contactez-nous !",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "rows",
+        "tone": "green",
+        "items": [
+          {
+            "title": "Elevage de moutons",
+            "body": "- Moutons robustes de race Ile de France croisés Suffolk\n- Nés et élevés à la ferme\n- Visite et vente sur pieds\n- Idéal pour l’entretien de vos surfaces enherbées\n- Appréciés pour la qualité de leur viande",
+            "image": {
+              "src": "/images/moutons.jpg",
+              "alt": "Deux moutons avec trois agneaux"
+            }
+          },
+          {
+            "title": "Foin de prairie naturelle",
+            "body": "- Foin et regain cultivés sur place\n- Production interne pour les besoins des animaux\n- Vente en gros et au détail des produits excédentaires",
+            "image": {
+              "src": "/images/recolte-foin.jpg",
+              "alt": "Un tracteur dans un champ entrain de récolter du foin"
+            }
+          },
+          {
+            "title": "Céréale à paille",
+            "body": "- Céréale à paille (blé) et maïs cultivés sur place\n- Production interne pour les besoins des animaux\n- Vente en gros et au détail des produits excédentaires",
+            "image": {
+              "src": "/images/box-quatre-chevaux.jpg",
+              "alt": "Quatre chevaux mangent à l'ombre dans un box"
+            }
+          },
+          {
+            "title": "Maïs",
+            "body": "- Production vendue en quasi-totalité à la coopérative, une petite partie étant destiné à l’élevage de moutons.",
+            "image": {
+              "src": "/images/champ-mais.jpg",
+              "alt": "Un champ de mais"
+            }
+          },
+          {
+            "title": "Bois de chauffage",
+            "body": "- Exploitation raisonnée et en circuit court\n- Essences principales : frêne, hêtre, sapin\n- Bois de chauffage sec, coupé et refendu\n- Stère débité en bûches de 33 ou de 50 cm\n- Livraison possible",
+            "image": {
+              "src": "/images/bois.jpg",
+              "alt": "Tas de bois de chauffage"
+            }
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "heading": "Vers la permaculture",
+        "body": "La **transformation** de la ferme [vers la permaculture](https://fr.wikipedia.org/wiki/Permaculture) est impressionnante et se réalise **pas à pas** depuis plusieurs années. Les parcs à chevaux ont été les premiers à être aménagés dans un environnement de proximité sauvage magnifique. La **nature** y est **reine**.\n\nReste à mettre en œuvre les principes permacoles sur l’ensemble des zones. Entre les haies fruitières, le parc à poules, le potager permacole sur le plan végétal et l’aménagement des installations en donnant notamment une seconde vie aux matériaux recyclés, les projets ne manquent pas !",
+        "photos": [
+          {
+            "src": "/images/jardin-permaculture.jpg",
+            "alt": "Un jardin avec un plan d'eau"
+          },
+          {
+            "src": "/images/femme-serre-plantes.jpg",
+            "alt": "Une femme regarde des plantes dans une serre"
+          },
+          {
+            "src": "/images/herisson.jpg",
+            "alt": "Un hérisson traverse un sentier"
+          },
+          {
+            "src": "/images/nid-oeuf.jpg",
+            "alt": "Un nid avec des œufs"
+          },
+          {
+            "src": "/images/chataigner.jpg",
+            "alt": "Un jeune châtaigner"
+          },
+          {
+            "src": "/images/papillon.jpg",
+            "alt": "Un papillon posé au sol"
+          },
+          {
+            "src": "/images/plantations.jpg",
+            "alt": "Un mélange de terre et de paille avec des plantations"
+          },
+          {
+            "src": "/images/jeunes-arbres.jpg",
+            "alt": "Deux jeunes arbres"
+          }
+        ]
+      }
+    ],
+    "seo": {
+      "title": "Produits fermiers  - Horse naturally",
+      "description": "Les produits fermiers de la ferme de l'ancienne scierie sont reconnues par de nombreux clients depuis plusieurs décennies."
+    }
+  },
+  "de": {
+    "hero": {
+      "title": "Hofprodukte – Bauernhof des alten Sägewerks",
+      "intro": "### Heute ist die Pferdepension die Haupttätigkeit des Hofes, aber ursprünglich war die gemischte Landwirtschaft die Grundlagen vom Bauernhof des alten Sägewerks."
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "body": "Die Schafzucht ist Xaviers Leidenschaft und er züchtet sie hautsächlich wegen ihres Fleisches. Der Überschuss der Hofprodukte (Heu, Stroh, Mais, Getreide) und Brennholz aus heimischen Wäldern werden ebenfalls bei uns verkauft.\n\nDie Produkte werden seit mehreren Jahrzenten von vielen unserer Kunden geschätzt und Xaviers Know-how ist ein Garant für ein hervorragen Qualität."
+      },
+      {
+        "type": "text",
+        "tone": "olive",
+        "align": "center",
+        "heading": "Alle unsere Hofprodukte sind käuflich zu erwerben",
+        "body": "Informationen, Bestellungen und Reservierungen:\n\n**Xavier Wittig +33 (0)6 75 54 21 62**",
+        "buttonLabel": "Kontakt",
+        "buttonHref": "/contact"
+      },
+      {
+        "type": "rows",
+        "tone": "green",
+        "items": [
+          {
+            "title": "Schafzucht",
+            "body": "- Ile de France gekreuzt Suffolk Schafen\n- Geboren und aufgewachsen auf dem Hof\n- Ideal für die Pflege Ihrer Rasenflächen\n- Geschätzt für die Qualität ihres Fleisches\n\n*Idealerweise gehen die Schafe im Frühjahr auf die Weide und in den nassen Monaten leben sie im Schafstall. Sie werden mit eigenem Heu und bei Bedarf mit selbst produzierten Getreide gefüttert.*"
+          },
+          {
+            "title": "Heu",
+            "body": "Um den Kreislauf der Pflanzen zu respektieren und qualitativ hochwertiges Heu zu erhalten, vermeiden wir es, die Wiesen zu früh zu mähen.\n\nDer zweite Schnitt ist für unsere Schafe und den Überschuss verkaufen wir.\n\n*Fast alle unsere Heuwiesen sind Naturwiesen.*"
+          },
+          {
+            "title": "Stroh",
+            "body": "Für das Einstreuen der Boxen und Liegeflächen, bevorzugen wir Getreidestroh, welches von den Pferden sehr geschätzt wird.\n\nWir produzieren mehrheitlich Weizen und verkaufen ihn, der Überschuss von Stroh kann auch bei uns gekauft werden."
+          },
+          {
+            "title": "Mais",
+            "body": "Die Produktion wird fast vollständig an die Genossenschaft verkauft, ein kleiner Teil ist für die Schafzucht bestimmt."
+          },
+          {
+            "title": "Brennholz",
+            "body": "- Brennholz getrocknet, geschnitten und gespaltet\n- Stere in 33 oder 50 cm langen Stämme geschnitten\n- Lieferung möglich\n\n*Wir unterhalten mehrere Waldparzellen in Oltingue und der Umgebung. Es wachsen vorwiegend Eschen, Buchen und Tannen, die besonders gut für Brennholz geeignet sind.*"
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "heading": "Auf dem Weg zur Permakultur",
+        "body": "Die Umgestaltung des Hofes erfolgt seit mehreren Jahren Schritt für Schritt und ist beeindruckend. Die Pferde Trails waren der erste Schritt welcher umgesetzt wurde in dieser herrlich wilden Umgebung.\n\nJetzt werden die Permakultur-Prinzipien in den anderen Bereichen umgesetzt. Es mangelt nicht an Projekten, es werden Obsthecken gepflanzt, ein Gemüsegarten angelegt, ein Hühnerhof geplant, die Anlage wird stetig weiterentwickelt und Recyclingmaterialien wiederbelebt."
+      }
+    ],
+    "seo": {
+      "title": "Landwirtschaftliche produkte - Horse Naturally",
+      "description": "Die landwirtschaftlichen Produkte von \"la ferme de l'ancienne scierie\" werden seit mehreren Jahrzehnten von vielen Kunden anerkannt."
+    }
+  }
+}

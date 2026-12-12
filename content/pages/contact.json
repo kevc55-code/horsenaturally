@@ -1,0 +1,71 @@
+{
+  "label": "Contact",
+  "fr": {
+    "hero": {
+      "title": "Contact Horse naturally",
+      "align": "center"
+    },
+    "blocks": [
+      {
+        "type": "contact",
+        "items": [
+          {
+            "icon": "phone",
+            "title": "Téléphone",
+            "body": "Pension pour chevaux – Mountain Trail :\n**[Myriam Hertzog +33 6 11 10 80 09](tel:+33611108009)**\n\nAutre demande :\n**[Xavier Wittig +33 6 75 54 21 62](tel:+33675542162)**"
+          },
+          {
+            "icon": "email",
+            "title": "E-mail",
+            "body": "[horsenaturally@gmail.com](mailto:horsenaturally@gmail.com)"
+          },
+          {
+            "icon": "address",
+            "title": "Adresse",
+            "body": "**[Horse naturally](https://goo.gl/maps/oax1LYZP8z5DVuC28)**\n**[Ferme de l’ancienne scierie](https://goo.gl/maps/oax1LYZP8z5DVuC28)**\nentrée par Rue de Wolschwiller 30\nOltingue 68480\nFrance"
+          }
+        ],
+        "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10784.828552725901!2d7.394754!3d47.485878!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x62aa6f2f4bd571db!2sHorse%20naturally%20-%20Pension%20chevaux%20-%20Pferdepension!5e0!3m2!1sfr!2sfr!4v1646844198422!5m2!1sfr!2sfr",
+        "mapLink": "https://goo.gl/maps/oax1LYZP8z5DVuC28"
+      }
+    ],
+    "seo": {
+      "title": "Contact  - Horse naturally",
+      "description": "Chez Horse naturally, nous répondons à toutes vos questions via notre formulaire de contact. N'hésitez pas à nous écrire !"
+    }
+  },
+  "de": {
+    "hero": {
+      "title": "Kontakt Horse naturally",
+      "align": "center"
+    },
+    "blocks": [
+      {
+        "type": "contact",
+        "items": [
+          {
+            "icon": "phone",
+            "title": "Telefon",
+            "body": "Pferdepension & Mountain Trail:\n**[Myriam Hertzog +33 6 11 10 80 09](tel:+33611108009)**\n\nAndere Anfragen:\n**[Xavier Wittig +33 6 75 54 21 62](tel:+33675542162)**"
+          },
+          {
+            "icon": "email",
+            "title": "E-Mail",
+            "body": "[horsenaturally@gmail.com](mailto:horsenaturally@gmail.com)"
+          },
+          {
+            "icon": "address",
+            "title": "Adresse",
+            "body": "**[Horse naturally](https://goo.gl/maps/oax1LYZP8z5DVuC28)**\n**[Ferme de l’ancienne scierie](https://goo.gl/maps/oax1LYZP8z5DVuC28)**\nEingang über Rue de Wolschwiller 30\nOltingue 68480\nFrankreich"
+          }
+        ],
+        "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10784.828552725901!2d7.394754!3d47.485878!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x62aa6f2f4bd571db!2sHorse%20naturally%20-%20Pension%20chevaux%20-%20Pferdepension!5e0!3m2!1sfr!2sfr!4v1646844198422!5m2!1sfr!2sfr",
+        "mapLink": "https://goo.gl/maps/oax1LYZP8z5DVuC28"
+      }
+    ],
+    "seo": {
+      "title": "Kontakt  - Horse naturally",
+      "description": "Bei Horse naturally beantworten wir alle Ihre Fragen über unser Kontaktformular. Zögern Sie nicht, uns zu schreiben!"
+    }
+  }
+}

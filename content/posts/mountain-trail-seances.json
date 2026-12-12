@@ -1,0 +1,23 @@
+{
+  "label": "Mountain Trail",
+  "fr": {
+    "date": "2023-01-17",
+    "title": "Mountain Trail",
+    "excerpt": "Prochaine séance le 2 septembre 2024 sur une ½ journée. Il reste 2 places. Informations et inscription au 06.11.10.80.09.",
+    "image": {
+      "src": "/images/mountain-trail-riviere.jpg",
+      "alt": "Mountain Trail : passage dans la rivière"
+    },
+    "body": "Découvrez notre parcours Mountain Trail de 25 dispositifs.\n\nInitiation en petit groupe par un juge MTHA et Brevet fédéral sur une ½ ou 1 journée.\n\nProchaine séance le 2 septembre 2024 sur une ½ journée. Il reste 2 places.\n\nInformations et inscription au 06.11.10.80.09.",
+    "buttonLabel": "Contactez-nous",
+    "buttonHref": "/contact"
+  },
+  "de": {
+    "date": "2023-01-17",
+    "title": "Neu : Mountain Trail",
+    "excerpt": "Entdecken Sie unseren ganz neuen Mountain Trail. Deutsch gesprochen.",
+    "body": "Entdecken Sie unseren ganz neuen Mountain Trail.\n\nDeutsch gesprochen.",
+    "buttonLabel": "Kontaktiere-uns",
+    "buttonHref": "/contact"
+  }
+}

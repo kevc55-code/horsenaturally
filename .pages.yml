@@ -1,0 +1,268 @@
+# Pages CMS (app.pagescms.org): what editors can change, with French labels.
+# Every save is a commit on main, and GitHub then rebuilds and publishes the
+# site in about two minutes (.github/workflows/deploy.yml).
+#
+# French and German use the same fields (&langFields). Photos are set in the
+# French section; a German photo left empty reuses the French one at the same
+# place (src/lib/content.ts, inheritImages).
+media:
+  input: public/images
+  output: /images
+
+content:
+  - name: settings
+    label: Réglages du site
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - { name: logo, label: "Logo (en-tête et pied de page)", type: image }
+      - { name: address, label: "Adresse (pied de page ; une ligne par ligne)", type: text }
+      - { name: phone, label: "Téléphone (pied de page), ex. +33 6 11 10 80 09", type: string }
+      - { name: email, label: "Adresse e-mail (pied de page, et inscription à la newsletter tant que le lien ci-dessous est vide)", type: string }
+      - { name: facebook, label: "Page Facebook, ex. https://www.facebook.com/… (vide : pas d'icône Facebook)", type: string }
+      - { name: newsletterUrl, label: "Lien d'inscription à la newsletter (ex. formulaire Brevo). Vide : le bouton « S'abonner » ouvre un e-mail à l'adresse ci-dessus.", type: string }
+
+  - name: pages
+    label: Pages du site
+    type: collection
+    path: content/pages
+    format: json
+    extension: json
+    filename: '{primary}.json'
+    view:
+      primary: label
+      fields: [label]
+    fields:
+      - { name: label, label: "Nom de la page (seulement dans cette liste ; le nom du fichier donne l'adresse de la page)", type: string }
+      - name: fr
+        label: "━━━━━━ FRANÇAIS ━━━━━━ textes, PHOTOS et mise en page"
+        type: object
+        fields: &langFields
+          - name: seo
+            label: "Référencement (Google)"
+            type: object
+            fields:
+              - { name: title, label: "Titre dans l'onglet et sur Google (vide : titre de la page)", type: string }
+              - { name: description, label: "Description sur Google (environ 150 caractères)", type: text }
+          - name: layout
+            label: "Mise en page"
+            type: select
+            options:
+              values:
+                - { value: "", label: "Normale" }
+                - { value: legal, label: "Texte juridique (grand titre, petits intertitres)" }
+          - name: hero
+            label: "En-tête de la page"
+            type: object
+            fields:
+              - { name: title, label: Titre, type: string }
+              - { name: intro, label: "Phrase sous le titre (**gras** possible)", type: text }
+              - name: image
+                label: "Grande photo en haut de la page, pleine largeur (vide : pas de photo)"
+                type: object
+                fields:
+                  - { name: src, label: "Photo (en allemand : laisser vide pour reprendre la photo française)", type: image }
+                  - { name: alt, label: "Description de la photo (pour les malvoyants et Google)", type: string }
+              - name: align
+                label: "Alignement du titre"
+                type: select
+                options:
+                  values:
+                    - { value: left, label: "À gauche" }
+                    - { value: center, label: "Centré" }
+              - name: tone
+                label: "Couleur de fond du titre"
+                type: select
+                options:
+                  values: &tones
+                    - { value: white, label: Blanc }
+                    - { value: pale, label: "Vert pâle" }
+                    - { value: sage, label: "Vert sauge" }
+                    - { value: green, label: "Vert (texte blanc)" }
+                    - { value: olive, label: "Olive foncé (texte blanc)" }
+          - { name: banner, label: "Accueil seulement : ligne sous « Horse naturally » (Ferme de l'ancienne scierie)", type: string }
+          - { name: headline, label: "Accueil seulement : grande ligne sous la photo (parties séparées par « – », chacune renvoie à la page du menu dans l'ordre)", type: string }
+          - name: logos
+            label: "Accueil seulement : image des logos"
+            type: object
+            fields:
+              - { name: src, label: Image, type: image }
+              - { name: alt, label: "Description de l'image", type: string }
+          - name: blocks
+            label: "Blocs de la page, de haut en bas. Chaque bloc est une bande pleine largeur. Gardez les mêmes blocs dans le même ordre en français et en allemand. Seuls les champs utiles au type choisi sont pris en compte (indiqués entre crochets)."
+            type: object
+            list: true
+            view:
+              fields: [type, heading]
+            fields:
+              - name: type
+                label: Type de bloc
+                type: select
+                options:
+                  values:
+                    - { value: text, label: "Texte" }
+                    - { value: split, label: "Photo + texte" }
+                    - { value: offer, label: "Formule de pension (moitié photo, moitié texte)" }
+                    - { value: image, label: "Bande photo pleine largeur" }
+                    - { value: cards, label: "Cartes avec photo" }
+                    - { value: rows, label: "Lignes texte + photo" }
+                    - { value: checklist, label: "Liste à cocher" }
+                    - { value: table, label: "Tableau" }
+                    - { value: tiles, label: "Vignettes (photo + texte)" }
+                    - { value: faq, label: "Questions / réponses" }
+                    - { value: testimonials, label: "Témoignages" }
+                    - { value: gallery, label: "Galerie photos" }
+                    - { value: news, label: "Actualités (les dernières, automatiquement)" }
+                    - { value: contact, label: "Coordonnées + carte" }
+                    - { value: video, label: "Vidéo" }
+              - name: tone
+                label: "Couleur de fond (vide : blanc ; cartes et lignes : vert ; actualités : olive)"
+                type: select
+                options:
+                  values: *tones
+              - { name: heading, label: "Titre du bloc", type: string }
+              - { name: subheading, label: "[Formule] Sous-titre", type: string }
+              - { name: anchor, label: "[Formule] Nom d'ancre pour les liens internes, ex. paddock-paradise (lien : /pension-chevaux#paddock-paradise)", type: string }
+              - name: facts
+                label: "[Formule] Places et prix (une ligne par info, **gras** possible)"
+                type: text
+              - name: body
+                label: "Texte. Ligne vide = nouveau paragraphe ; « - » en début de ligne = puce ; **gras** ; *italique* ; [texte](/contact) = lien vers une page du site ; [texte](https://…) = lien externe ; ### Titre = petit titre"
+                type: text
+              - name: align
+                label: "[Texte] Alignement"
+                type: select
+                options:
+                  values:
+                    - { value: left, label: "À gauche" }
+                    - { value: center, label: "Centré" }
+              - name: image
+                label: "Photo [Texte : petite image au-dessus ; Photo + texte ; Formule ; Bande photo]"
+                type: object
+                fields:
+                  - { name: src, label: "Photo (en allemand : laisser vide pour reprendre la photo française)", type: image }
+                  - { name: alt, label: "Description de la photo", type: string }
+              - name: imageSide
+                label: "[Photo + texte, Formule] Côté de la photo"
+                type: select
+                options:
+                  values:
+                    - { value: left, label: Gauche }
+                    - { value: right, label: Droite }
+              - name: imageSize
+                label: "[Photo + texte] Largeur de la photo"
+                type: select
+                options:
+                  values:
+                    - { value: medium, label: "Normale (un tiers)" }
+                    - { value: small, label: "Petite (un quart)" }
+              - name: photos
+                label: "Photos [Galerie ; Formule : plusieurs photos = diaporama]"
+                type: object
+                list: true
+                fields:
+                  - { name: src, label: Photo, type: image }
+                  - { name: alt, label: "Description de la photo", type: string }
+              - { name: buttonLabel, label: "Bouton : texte (vide : pas de bouton)", type: string }
+              - { name: buttonHref, label: "Bouton : lien, ex. /contact, /pension-chevaux#paddock-paradise, #newsletter ou https://…", type: string }
+              - { name: points, label: "[Liste à cocher] Points", type: string, list: true }
+              - { name: resultsHeading, label: "[Liste à cocher] Titre de la seconde liste", type: string }
+              - { name: results, label: "[Liste à cocher] Points de la seconde liste", type: string, list: true }
+              - { name: columns, label: "[Tableau] En-têtes de colonnes", type: string, list: true }
+              - name: rows
+                label: "[Tableau] Lignes"
+                type: object
+                list: true
+                fields:
+                  - { name: label, label: "Intitulé de la ligne", type: string }
+                  - { name: cells, label: "Cases, dans l'ordre des colonnes", type: string, list: true }
+              - name: variant
+                label: "[Vignettes] Style"
+                type: select
+                options:
+                  values:
+                    - { value: "", label: "Équipements (texte centré)" }
+                    - { value: team, label: "Équipe (texte aligné à gauche)" }
+              - name: items
+                label: "Éléments [Cartes, Lignes, Vignettes, Questions, Témoignages, Coordonnées]"
+                type: object
+                list: true
+                fields:
+                  - { name: title, label: "[Cartes, Lignes, Coordonnées] Titre", type: string }
+                  - { name: body, label: "[Cartes, Lignes, Coordonnées] Texte", type: text }
+                  - { name: text, label: "[Vignettes, Témoignages] Texte", type: text }
+                  - { name: question, label: "[Questions] Question", type: string }
+                  - { name: answer, label: "[Questions] Réponse", type: text }
+                  - { name: name, label: "[Témoignages] Nom (et cheval, date)", type: string }
+                  - { name: detail, label: "[Témoignages] Formule de pension", type: string }
+                  - name: icon
+                    label: "[Coordonnées] Icône"
+                    type: select
+                    options:
+                      values:
+                        - { value: phone, label: "Téléphone" }
+                        - { value: email, label: "E-mail" }
+                        - { value: address, label: "Adresse" }
+                  - name: image
+                    label: "Photo [Cartes, Lignes, Vignettes, Témoignages] (en allemand : vide = photo française)"
+                    type: object
+                    fields:
+                      - { name: src, label: Photo, type: image }
+                      - { name: alt, label: "Description de la photo", type: string }
+              - { name: mapEmbed, label: "[Coordonnées] Adresse d'intégration Google Maps (https://www.google.com/maps/embed?…)", type: string }
+              - { name: mapLink, label: "[Coordonnées] Lien « Ouvrir dans Google Maps »", type: string }
+              - { name: url, label: "[Vidéo] Lien YouTube ou Vimeo", type: string }
+          - name: bandImage
+            label: "Photo en bas de la page, au-dessus du pied de page (vide : aucune)"
+            type: object
+            fields:
+              - { name: src, label: "Photo (en allemand : laisser vide pour reprendre la photo française)", type: image }
+              - { name: alt, label: "Description de la photo", type: string }
+      - name: de
+        label: "━━━━━━ DEUTSCH ━━━━━━ Texte (photos : vides = photos françaises)"
+        type: object
+        fields: *langFields
+
+  - name: posts
+    label: Actualités
+    type: collection
+    path: content/posts
+    format: json
+    extension: json
+    filename: '{primary}.json'
+    view:
+      primary: label
+      fields: [label]
+      sort: [label]
+    fields:
+      - { name: label, label: "Nom de l'actualité (le nom du fichier donne l'adresse : /actualites/nom-du-fichier)", type: string }
+      - name: fr
+        label: "━━━━━━ FRANÇAIS ━━━━━━"
+        type: object
+        fields: &postFields
+          - { name: date, label: "Date (les plus récentes s'affichent en premier)", type: date }
+          - { name: title, label: Titre, type: string }
+          - { name: excerpt, label: "Résumé pour la liste des actualités (vide : début du texte)", type: text }
+          - name: image
+            label: "Photo (en allemand : vide = photo française)"
+            type: object
+            fields:
+              - { name: src, label: Photo, type: image }
+              - { name: alt, label: "Description de la photo", type: string }
+          - name: body
+            label: "Texte. Ligne vide = nouveau paragraphe ; « - » = puce ; **gras** ; *italique* ; [texte](/contact) = lien"
+            type: text
+          - { name: videosHeading, label: "Titre au-dessus des vidéos", type: string }
+          - name: videos
+            label: "Vidéos (lien YouTube ou Vimeo, ou fichier vidéo envoyé dans les médias)"
+            type: object
+            list: true
+            fields:
+              - { name: url, label: "Lien de la vidéo", type: string }
+          - { name: buttonLabel, label: "Bouton : texte (ex. Contactez-nous)", type: string }
+          - { name: buttonHref, label: "Bouton : lien (ex. /contact)", type: string }
+      - name: de
+        label: "━━━━━━ DEUTSCH ━━━━━━"
+        type: object
+        fields: *postFields
