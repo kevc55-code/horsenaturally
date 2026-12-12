@@ -3,7 +3,7 @@
   "fr": {
     "hero": {
       "title": "Les produits fermiers de la ferme de l’ancienne scierie",
-      "intro": "### Si la pension pour chevaux est aujourd’hui l’activité principale de la ferme, **la polyculture-élevage** de moutons en est l’**activité originelle**avec l’ancienne scierie familiale.",
+      "intro": "Si la pension pour chevaux est aujourd’hui l’activité principale de la ferme, **la polyculture-élevage** de moutons en est l’**activité originelle** avec l’ancienne scierie familiale.",
       "image": {
         "src": "/images/champs-foin.jpg",
         "alt": "Un grand champ avec des bottes de foins"
@@ -117,7 +117,7 @@
   "de": {
     "hero": {
       "title": "Hofprodukte – Bauernhof des alten Sägewerks",
-      "intro": "### Heute ist die Pferdepension die Haupttätigkeit des Hofes, aber ursprünglich war die gemischte Landwirtschaft die Grundlagen vom Bauernhof des alten Sägewerks."
+      "intro": "Heute ist die Pferdepension die Haupttätigkeit des Hofes, aber ursprünglich war die gemischte Landwirtschaft die Grundlagen vom Bauernhof des alten Sägewerks."
     },
     "blocks": [
       {
