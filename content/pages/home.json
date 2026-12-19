@@ -1,18 +1,23 @@
 {
   "label": "Accueil",
   "fr": {
+    "seo": {
+      "title": "Horse naturally - Pension pour chevaux, coaching équin...",
+      "description": "Horse naturally vous propose une pension pour chevaux en pleine nature, des produits fermiers locaux de qualité et l’opportunité de bénéficier d’un coaching individuel avec la participation du cheval-coach."
+    },
     "hero": {
       "title": "Horse naturally",
       "intro": "Oltingue, à **20 mn des portes de Bâle** en Suisse",
       "image": {
-        "src": "/images/image-enclos-chevaux-dos.jpg"
+        "src": "/images/image-enclos-chevaux-dos.jpg",
+        "alt": "Chevaux en troupeau sur la piste du Paddock Paradise"
       }
     },
     "banner": "Ferme de l’ancienne scierie",
-    "headline": "Pension pour chevaux – Mountain Trail – Produits fermiers",
+    "headline": "Pension pour chevaux – EquiConnected – Produits fermiers",
     "logos": {
       "src": "/images/logo-ferme-ancienne-scierie.jpg",
-      "alt": "Logo Horse Naturally et logo de la ferme de l'ancienne scierie"
+      "alt": "Logo Horse naturally et logo de la ferme de l'ancienne scierie"
     },
     "blocks": [
       {
@@ -23,8 +28,8 @@
       },
       {
         "type": "text",
-        "heading": "Horse naturally, pour le bien-être du cheval et de l’homme",
-        "body": "Nos installations se situent **[à Oltingue (Alsace)](https://goo.gl/maps/ZaZr6MD3D5myrn3D7), en région frontalière avec la Suisse**. Nous proposons une pension pour chevaux et un parcours de Mountain Trail en pleine nature ainsi que des produits fermiers locaux de qualité.\nNotre environnement, au charme indéniable, est naturel et sauvage. Il est doté d’une extraordinaire biodiversité.\n\n**Précurseurs** de la pension pour chevaux en **Paddock Paradise** avec des **soins alternatifs** à la médecine vétérinaire conventionnelle, nos installations proposent plus de 2 km de parcours sur des pistes stabilisées permettant aux chevaux de satisfaire leurs **besoins primordiaux** par tous les temps.\n\nRespect, bienveillance et partage font partie de nos valeurs, pour une vie joyeuse, au plus près du vivant.\n\nLa configuration de notre domaine, nous permet de vous accueillir avec sérénité. Les chevaux en pension et les visiteurs profitent de notre cadre rassurant pour s’offrir une pause de calme et de bien-être.\n\n*Xavier Wittig et Myriam Hertzog-Wittig*",
+        "heading": "Horse naturally, pour le bien-être du cheval et de l’Homme",
+        "body": "Nos installations se situent **[à Oltingue (Alsace)](https://goo.gl/maps/ZaZr6MD3D5myrn3D7), en région frontalière avec la Suisse**. Nous proposons une pension pour chevaux et un parcours de Mountain Trail en pleine nature ainsi que des produits fermiers locaux de qualité.\nNotre environnement, au charme indéniable, est naturel et sauvage. Il est doté d’une extraordinaire biodiversité.\n\n**Précurseurs** de la pension pour chevaux en **Paddock Paradise** avec des **soins alternatifs** à la médecine vétérinaire conventionnelle, nos installations proposent plus de 2 km de parcours sur des pistes stabilisées permettant aux chevaux de satisfaire leurs **besoins primordiaux de mouvement, de grégarité et d'alimentation adaptée** par tous les temps.\n\nRespect, bienveillance et partage font partie de nos valeurs, pour une vie joyeuse, au plus près du vivant.\n\nLa configuration de notre domaine, nous permet de vous accueillir avec sérénité. Les chevaux en pension et les visiteurs profitent de notre cadre rassurant pour s’offrir une pause de calme et de bien-être.\n\nEt depuis octobre 2025 d'autres passionnés nous ont rejoints au sein de l'**association à but non lucratif EquiConnected** dont le but est de **faire connaître les besoins fondamentaux des chevaux** auprès d'un large public, de leurs conditions d'hébergement, les soins naturels jusqu'à leur épanouissement, avec comme point d'orgue la **relation inter-espèces**.\n\n*Xavier Wittig et Myriam Hertzog-Wittig*",
         "buttonLabel": "Contactez-nous !",
         "buttonHref": "/contact"
       },
@@ -34,7 +39,7 @@
         "items": [
           {
             "title": "Pension pour chevaux",
-            "body": "Horse naturally accueille principalement des chevaux de loisirs ainsi que des jeunes chevaux.\nIls bénéficient d’un environnement respectant leurs **besoins fondamentaux de mouvement, de vie sociale et d’intégrité.**\n\nNos 4 formules :\n\n- La pension Paddock Paradise – 12 à 14 places pour des hongres\n- Pension Paddock Paradise Rutle – 10 à 12 places dans un groupe mixte de pouliches et de juments\n- La Pension Paddock-Box & paddock-trail collectif – 5 à 6 places pour des juments\n- Pension privative Paddock de la Carrière – actuellement complète\n\nPour connaître nos disponibilités en termes de place, merci de prendre [contact](/contact).\n\nEn savoir plus sur **[la pension pour chevaux](/pension-chevaux)**…",
+            "body": "Horse naturally accueille principalement des chevaux de loisirs ainsi que des jeunes chevaux.\nIls bénéficient d’un environnement respectant leurs **besoins fondamentaux de mouvement, de vie sociale et d’intégrité.**\n\nNos 4 formules :\n\n- La pension Paddock Paradise – 12 à 14 places pour des hongres\n- Pension Paddock Paradise Rutle – 10 à 12 places dans un groupe mixte\n- La Pension Paddock-Box & paddock-trail collectif – 6 à 8 places pour des juments\n- Pension privative Paddock de la Carrière – **disponible pour 3 poneys ou 2 chevaux**\n\nPour connaître les places disponibilités, merci de prendre [contact](/contact).\n\nEn savoir plus sur **[la pension pour chevaux](/pension-chevaux)**…",
             "image": {
               "src": "/images/image-pension-chevaux.jpg"
             }
@@ -73,13 +78,13 @@
     ],
     "bandImage": {
       "src": "/images/image-chevaux-foin.jpg"
-    },
-    "seo": {
-      "title": "Horse naturally - Pension pour chevaux, coaching équin...",
-      "description": "Horse naturally vous propose une pension pour chevaux en pleine nature, des produits fermiers locaux de qualité et l’opportunité de bénéficier d’un coaching individuel avec la participation du cheval-coach."
     }
   },
   "de": {
+    "seo": {
+      "title": "Horse Naturally - Pferdepension, Pferdecoaching...",
+      "description": "Horse Naturally bietet Ihnen eine Pension für Pferde inmitten der Natur, hochwertige Produkte aus der heimischen Landwirtschaft und die Möglichkeit, von einem individuellen Coaching unter Beteiligung des Pferdetrainers zu profitieren."
+    },
     "hero": {
       "title": "Horse naturally",
       "intro": "Oltingue – Frankreich, **nur 20 Minuten von Basel entfernt**"
@@ -126,10 +131,6 @@
         "buttonLabel": "Newsletter abonnieren",
         "buttonHref": "#newsletter"
       }
-    ],
-    "seo": {
-      "title": "Horse Naturally - Pferdepension, Pferdecoaching...",
-      "description": "Horse Naturally bietet Ihnen eine Pension für Pferde inmitten der Natur, hochwertige Produkte aus der heimischen Landwirtschaft und die Möglichkeit, von einem individuellen Coaching unter Beteiligung des Pferdetrainers zu profitieren."
-    }
+    ]
   }
 }
